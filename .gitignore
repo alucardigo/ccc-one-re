@@ -1,0 +1,34 @@
+# Decompiled output (large, not needed in repo)
+apk-out/
+touch-out/
+lobby-out/
+touch-uwp-out/
+lobby-uwp-out/
+
+# Original CLI-Anything scaffolding (superseded by ccc_one/)
+cli-anything/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with tokens (never commit)
+.ccc-one/

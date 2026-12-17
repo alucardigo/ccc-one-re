@@ -1,0 +1,330 @@
+{
+  "universalKeys": [
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 2000,
+      "description": "RT Bumper cover clip"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 2002,
+      "description": "Upper plate"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "location": "R",
+      "universalKey": 2003,
+      "description": "Retaining brkt"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 2004,
+      "description": "RT Corner support"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 2005,
+      "description": "LT Corner support"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 2006,
+      "description": "Lower bracket"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1000,
+      "description": "Bumper cover"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1014,
+      "description": "Upper grille"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1368,
+      "description": "Closure panel"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "location": "R",
+      "universalKey": 1043,
+      "description": "Bezel"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "location": "L",
+      "universalKey": 1043,
+      "description": "Bezel"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1021,
+      "description": "Nameplate"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1035,
+      "description": "Energy absorber"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1034,
+      "description": "Impact bar"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1101,
+      "description": "Lower support"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1015,
+      "description": "Lower grille"
+    },
+    {
+      "groupId": 1047,
+      "groupOrder": 1,
+      "groupName": "FRONT BUMPER & GRILLE",
+      "universalKey": 1043,
+      "description": "Bezel"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "R",
+      "universalKey": 1011,
+      "description": "Fog lamp"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "R",
+      "universalKey": 1054,
+      "description": "Side marker lamp"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "L",
+      "universalKey": 1011,
+      "description": "Fog lamp"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "L",
+      "universalKey": 1054,
+      "description": "Side marker lamp"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "R",
+      "universalKey": 1002,
+      "description": "Headlamp assy"
+    },
+    {
+      "groupId": 1057,
+      "groupOrder": 2,
+      "groupName": "FRONT LAMPS",
+      "location": "L",
+      "universalKey": 1002,
+      "description": "Headlamp assy"
+    },
+    {
+      "groupId": 1066,
+      "groupOrder": 3,
+      "groupName": "HOOD",
+      "universalKey": 1010,
+      "description": "Hood"
+    },
+    {
+      "groupId": 1202,
+      "groupOrder": 4,
+      "groupName": "RADIATOR SUPPORT",
+      "universalKey": 1038,
+      "description": "Radiator support"
+    },
+    {
+      "groupId": 1159,
+      "groupOrder": 5,
+      "groupName": "WINDSHIELD",
+      "universalKey": 1028,
+      "description": "Windshield"
+    }
+  ],
+  "predictions": [
+    {
+      "operation": "Replace",
+      "operationProbability": 0.79,
+      "damageProbability": 0.95,
+      "universalKey": 2006
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.999,
+      "damageProbability": 0.95,
+      "locationId": "R",
+      "universalKey": 2003
+    },
+    {
+      "operation": "Repair",
+      "operationProbability": 0.8962,
+      "damageProbability": 0.95,
+      "locationId": "L",
+      "universalKey": 1011
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.946,
+      "damageProbability": 0.95,
+      "locationId": "L",
+      "universalKey": 1011
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.930,
+      "damageProbability": 0.95,
+      "locationId": "R",
+      "universalKey": 1002
+    },
+    {
+      "operation": "Repair",
+      "locationId": "R",
+      "operationProbability": 0.942,
+      "damageProbability": 0.95,
+      "universalKey": 1002
+    },
+    {
+      "operation": "Replace",
+      "locationId": "R",
+      "operationProbability": 0.812,
+      "damageProbability": 0.95,
+      "universalKey": 1043
+    },
+    {
+      "operation": "Repair",
+      "operationProbability": 0.9376576,
+      "damageProbability": 0.9534255,
+      "laborHours": 22.5,
+      "universalKey": 1010
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.222344,
+      "damageProbability": 0.6345333,
+      "universalKey": 1010
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.925,
+      "damageProbability": 0.95,
+      "universalKey": 1015
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.935,
+      "damageProbability": 0.50,
+      "universalKey": 2002
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.95531234,
+      "damageProbability": 0.9544654,
+      "universalKey": 2004
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.833,
+      "damageProbability": 0.95,
+      "universalKey": 1000
+    },
+    {
+      "operation": "Repair",
+      "operationProbability": 0.8332342,
+      "damageProbability": 0.9566345,
+      "universalKey": 1000
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 1.00,
+      "damageProbability": 0.95,
+      "universalKey": 1038
+    },
+    {
+      "operation": "Repair",
+      "operationProbability": 0.890,
+      "damageProbability": 0.95,
+      "universalKey": 1038
+    },
+    {
+      "operation": "Repair",
+      "operationProbability": 0.7944443,
+      "damageProbability": 0.952134,
+      "universalKey": 1101
+    },
+    {
+      "operation": "Replace",
+      "operationProbability": 0.65,
+      "damageProbability": 0.95,
+      "universalKey": 1101
+    }
+  ],
+  "settings": [
+    {
+      "key":"DisplayOperationPredictions",
+      "value":"True"
+    },
+    {
+      "key":"PredictionThreshold",
+      "value":"90"
+    },
+    {
+      "key":"DisplayRepairHourPredictions",
+      "value":"True"
+    },
+    {
+      "key":"AutoApplyRepairHourPredictions",
+      "value":"True"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+ [
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 1,
+  "descriptionText": "Right Front"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 2,
+  "descriptionText": "Right Front Pillar"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 3,
+  "descriptionText": "Right T-Bone"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 4,
+  "descriptionText": "Right Quarter Post"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 5,
+  "descriptionText": "Right Rear"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 6,
+  "descriptionText": "Rear"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 7,
+  "descriptionText": "Left Rear"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 8,
+  "descriptionText": "Left Quarter Post"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 9,
+  "descriptionText": "Left T-Bone"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 10,
+  "descriptionText": "Left Front Pillar"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 11,
+  "descriptionText": "Left Front"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 12,
+  "descriptionText": "Front"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 13,
+  "descriptionText": "Rollover"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 14,
+  "descriptionText": "Unknown"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 16,
+  "descriptionText": "Non-Collision"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 25,
+  "descriptionText": "Hood"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 26,
+  "descriptionText": "Deck Lid"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 27,
+  "descriptionText": "Roof"
+  },
+  {
+  "carrierCode": "SF",
+  "ciecaCode": 28,
+  "descriptionText": "Undercarriage"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 1,
+  "descriptionText": "Right Front"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 2,
+  "descriptionText": "Right Front Pillar"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 3,
+  "descriptionText": "Right T-Bone"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 4,
+  "descriptionText": "Right Quarter Post"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 5,
+  "descriptionText": "Right Rear"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 6,
+  "descriptionText": "Rear"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 7,
+  "descriptionText": "Left Rear"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 8,
+  "descriptionText": "Left Quarter Post"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 9,
+  "descriptionText": "Left T-Bone"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 10,
+  "descriptionText": "Left Front Pillar"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 11,
+  "descriptionText": "Left Front"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 12,
+  "descriptionText": "Front"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 13,
+  "descriptionText": "Rollover"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 14,
+  "descriptionText": "UnKnown"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 15,
+  "descriptionText": "Total Loss"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 16,
+  "descriptionText": "Non-Collision"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 25,
+  "descriptionText": "Hood"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 26,
+  "descriptionText": "Deck Lid"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 27,
+  "descriptionText": "Roof"
+  },
+  {
+  "carrierCode": "US",
+  "ciecaCode": 28,
+  "descriptionText": "Undercarriage"
+  }
+]

@@ -1,0 +1,232 @@
+  {
+  "environments": [
+    {
+      "name": "Floater PC (DEV)",
+      "url": "http://CR-FLOAT1-L9W10.win.cccis.com/CCCOneTablet/",
+      "selected": false,
+      "attachmentDownloadUrl": "http://CR-FLOAT1-L9W10.win.cccis.com/CCCOneTablet",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.dev.palestra.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oa1itbnpa7ZW1wyb0h8",
+        "issuer": "https://qacccis.oktapreview.com/oauth2/aus1b0tnhpnfoYj5i0h8",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://qa.estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://alpha-vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://qa.services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://servicesqa.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiIxMGZlYjhjODAwNDAzNWY4MWVkMDQ1YzkxMzYyODhlOWY0YjY0MTI2ZTNhODg0ZGI4Yjk3YTk2NjNhNzhkMWNmNTVkMWMwNmNlODI2ZTc2ODk0MTBjODE1NGY0YTE1NTQ2Njk3MGYxOGUyMGFjNzY1ZTljNmM5MDQ2MTQ5MTFiZDQ0OWU4MzYwM2Q5ODZkZjk4YzJkYTUxNDc0YTkzMWUwOGMzZTE5OGNiZjI5M2Y3NWVlYjc1NTcwMjc1MTUyNzVkZGU1NmU0MGYxMGJhYzcxZTNkYWExNGVjZDkyZjJiOGU2Yzg2MzMzNzU5MTFmNjg0OWE4MjA0NTY2YmUyYTY2NjZmNzAxMWZlZTIyMzM4OGQ1OWE5MWE0ZGE3YTZjYTcuY2ZhNjUyMjFiMmE4YzY2OTI3ZTViNDFkM2Y2MmQ1YzEuNTVlYmFjMjBjM2Q2MzkxNDc5MjVjNTlkZjBmZWE4OGZjOWZhZGI0ODVlOWIyOTM5NzcyY2YxMWI4M2JmN2Q4ZiJ9.fcH_lU3_Otj0TUOQS8jLh-M4012wg_DUsyFazaT0ZgYviFRj-P8fc1flNO-YDWGA3CdKHL0K2FM_PkDZN75_oGF7A6r7n3PM9pM5JOId6ud3XSwvDrc6EIfEY1zTyEsSD_-7uGrNH9PLgEoLmU_atzVI64NPCq_hcOxbt_y1nc4"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartswsqa.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://qa.services.cccone.com/api/timemgmt/v1"
+      }
+    },
+    {
+      "name": "QA",
+      "url": "https://servicesqa.mycccportal.com/CCCOne/RF/ONEWeb/",
+      "selected": false,
+      "attachmentDownloadUrl": "https://servicesqa.mycccportal.com/CCCOne/RF/ONEWeb",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.palestra.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oa1itbnpa7ZW1wyb0h8",
+        "issuer": "https://qacccis.oktapreview.com/oauth2/aus1b0tnhpnfoYj5i0h8",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://qa.estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://alpha-vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://qa.services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://servicesqa.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiIxMGZlYjhjODAwNDAzNWY4MWVkMDQ1YzkxMzYyODhlOWY0YjY0MTI2ZTNhODg0ZGI4Yjk3YTk2NjNhNzhkMWNmNTVkMWMwNmNlODI2ZTc2ODk0MTBjODE1NGY0YTE1NTQ2Njk3MGYxOGUyMGFjNzY1ZTljNmM5MDQ2MTQ5MTFiZDQ0OWU4MzYwM2Q5ODZkZjk4YzJkYTUxNDc0YTkzMWUwOGMzZTE5OGNiZjI5M2Y3NWVlYjc1NTcwMjc1MTUyNzVkZGU1NmU0MGYxMGJhYzcxZTNkYWExNGVjZDkyZjJiOGU2Yzg2MzMzNzU5MTFmNjg0OWE4MjA0NTY2YmUyYTY2NjZmNzAxMWZlZTIyMzM4OGQ1OWE5MWE0ZGE3YTZjYTcuY2ZhNjUyMjFiMmE4YzY2OTI3ZTViNDFkM2Y2MmQ1YzEuNTVlYmFjMjBjM2Q2MzkxNDc5MjVjNTlkZjBmZWE4OGZjOWZhZGI0ODVlOWIyOTM5NzcyY2YxMWI4M2JmN2Q4ZiJ9.fcH_lU3_Otj0TUOQS8jLh-M4012wg_DUsyFazaT0ZgYviFRj-P8fc1flNO-YDWGA3CdKHL0K2FM_PkDZN75_oGF7A6r7n3PM9pM5JOId6ud3XSwvDrc6EIfEY1zTyEsSD_-7uGrNH9PLgEoLmU_atzVI64NPCq_hcOxbt_y1nc4"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartswsqa.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://qa.services.cccone.com/api/timemgmt/v1"
+      }
+    },
+    {
+      "name": "CT",
+      "url": "https://servicesct.mycccportal.com/CCCOne/RF/ONEWeb/",
+      "selected": false,
+      "attachmentDownloadUrl": "https://servicesct.mycccportal.com/CCCOne/RF/ONEWeb",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.clienttest.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oa1l3wnu5wW43D0P0h8",
+        "issuer": "https://ctauth.cccis.com/oauth2/aus1buoi7fcDnHxAP0h8",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://ct.estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://alpha-vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://ct.services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://servicesct.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiIxMGZlYjhjODAwNDAzNWY4MWVkMDQ1YzkxMzYyODhlOWY0YjY0MTI2ZTNhODg0ZGI4Yjk3YTk2NjNhNzhkMWNmNTVkMWMwNmNlODI2ZTc2ODk0MTBjODE1NGY0YTE1NTQ2Njk3MGYxOGUyMGFjNzY1ZTljNmM5MDQ2MTQ5MTFiZDQ0OWU4MzYwM2Q5ODZkZjk4YzJkYTUxNDc0YTkzMWUwOGMzZTE5OGNiZjI5M2Y3NWVlYjc1NTcwMjc1MTUyNzVkZGU1NmU0MGYxMGJhYzcxZTNkYWExNGVjZDkyZjJiOGU2Yzg2MzMzNzU5MTFmNjg0OWE4MjA0NTY2YmUyYTY2NjZmNzAxMWZlZTIyMzM4OGQ1OWE5MWE0ZGE3YTZjYTcuY2ZhNjUyMjFiMmE4YzY2OTI3ZTViNDFkM2Y2MmQ1YzEuNTVlYmFjMjBjM2Q2MzkxNDc5MjVjNTlkZjBmZWE4OGZjOWZhZGI0ODVlOWIyOTM5NzcyY2YxMWI4M2JmN2Q4ZiJ9.fcH_lU3_Otj0TUOQS8jLh-M4012wg_DUsyFazaT0ZgYviFRj-P8fc1flNO-YDWGA3CdKHL0K2FM_PkDZN75_oGF7A6r7n3PM9pM5JOId6ud3XSwvDrc6EIfEY1zTyEsSD_-7uGrNH9PLgEoLmU_atzVI64NPCq_hcOxbt_y1nc4"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartswsct.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://ct.services.cccone.com/api/timemgmt/v1"
+      }
+    },
+    {
+      "name": "Int",
+      "url": "https://servicesint.mycccportal.com/CCCOne/RF/ONEWeb/",
+      "selected": false,
+      "attachmentDownloadUrl": "https://servicesint.mycccportal.com/CCCOne/RF/ONEWeb",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.palestra.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oa1itbnpa7ZW1wyb0h8",
+        "issuer": "https://intcccis.oktapreview.com/oauth2/aus1b0tnhpnfoYj5i0h8",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://int.estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://alpha-vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://in.services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://servicesint.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiIxMGZlYjhjODAwNDAzNWY4MWVkMDQ1YzkxMzYyODhlOWY0YjY0MTI2ZTNhODg0ZGI4Yjk3YTk2NjNhNzhkMWNmNTVkMWMwNmNlODI2ZTc2ODk0MTBjODE1NGY0YTE1NTQ2Njk3MGYxOGUyMGFjNzY1ZTljNmM5MDQ2MTQ5MTFiZDQ0OWU4MzYwM2Q5ODZkZjk4YzJkYTUxNDc0YTkzMWUwOGMzZTE5OGNiZjI5M2Y3NWVlYjc1NTcwMjc1MTUyNzVkZGU1NmU0MGYxMGJhYzcxZTNkYWExNGVjZDkyZjJiOGU2Yzg2MzMzNzU5MTFmNjg0OWE4MjA0NTY2YmUyYTY2NjZmNzAxMWZlZTIyMzM4OGQ1OWE5MWE0ZGE3YTZjYTcuY2ZhNjUyMjFiMmE4YzY2OTI3ZTViNDFkM2Y2MmQ1YzEuNTVlYmFjMjBjM2Q2MzkxNDc5MjVjNTlkZjBmZWE4OGZjOWZhZGI0ODVlOWIyOTM5NzcyY2YxMWI4M2JmN2Q4ZiJ9.fcH_lU3_Otj0TUOQS8jLh-M4012wg_DUsyFazaT0ZgYviFRj-P8fc1flNO-YDWGA3CdKHL0K2FM_PkDZN75_oGF7A6r7n3PM9pM5JOId6ud3XSwvDrc6EIfEY1zTyEsSD_-7uGrNH9PLgEoLmU_atzVI64NPCq_hcOxbt_y1nc4"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartswsqa.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://in.services.cccone.com/api/timemgmt/v1"
+      }
+    },
+    {
+      "name": "PX",
+      "url": "https://servicespx.mycccportal.com/CCCOne/RF/ONEWeb/",
+      "selected": false,
+      "attachmentDownloadUrl": "https://servicespx.mycccportal.com/CCCOne/RF/ONEWeb",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.palestra.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oa1l40nktdmNybEs0h8",
+        "issuer": "https://pxauth.cccis.com/oauth2/aus1bup8w8ccKtqpk0h8",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://px.estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://px.services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://servicespx.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiI4ODQxMWFjYmFlMjc2MWE1YzJkNjk2ZDkzN2ZhYzhkOTZiYTA4NzYxMjNjMTRkZWY0ODUwOWFjMzNhOGMxMDdlMWI3YzI0YWYxY2FlYzk3MmE2MzJlYWIyODY3MmQ2N2U3MzQ0MDUxZTc4NDk1NzFkNmY3NjAyMDE3OTdiZmIyZjg1ODU2ZmQwYWRhYjk0NTYyODNiNjg0ZjkzMjhjMTFjODA1NDI2OWU3OWViMDY1ZjJiNTRlYjdmZWI3NjY5NDliNzUyMzAxMjBkZDNkNzMwMDc5YmI5Y2I0MWUzMDI2ODEyMjA3ZTNhMTZhN2U2ZGEzNTNkM2Q1NGU2MTYwOGZjNTMxYmJmYWJmNDcxODFiNzVmZjk0MWZkNTYwZTAyODcuMzMwNTQ4YmU0NzY3NmI1YzVlNTMzMTI3NGU0NjVjZDAuNjcyYzI2OTc1Y2NjNTFjYjg0OWNjNjI0ODk2YjliMzdmZmYyN2Q3MTA0YTgzZTkwYWVmNWRjNzNmMzk4YTYwMCJ9.Xm7PqGnEf_x2Gn_wAdioSVQ4qPTvQpWusjlVMho-Zk5l38UlerjKKnOm8Sq3Vu4r4WXkEC_uOJWAmd4vpxAs6DWxnHpVTN126dcE5mSajqj_1Tsk9VLVuGi58I6vGYVatwJjHkJ9p_Mzu52K0Lb8wU5zCaLqzFRHKnpg1PSBJsY"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartswspx.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://px.services.cccone.com/api/timemgmt/v1"
+      }
+    },
+    {
+      "name": "Prod",
+      "url": "https://services.mycccportal.com/CCCOne/RF/ONEWeb/",
+      "selected": false,
+      "attachmentDownloadUrl": "https://services.mycccportal.com/CCCOne/RF/ONEWeb",
+      "diagnosticScanServiceInfo": {
+        "baseUrl": "https://api.platform.cccis.com"
+      },
+      "oktaConfigInfo": {
+        "signinRedirectUri": "com.cccone.rfapp.mobile:/login",
+        "signoutRedirectUri": "com.cccone.rfapp.mobile:/logout",
+        "clientId": "0oabvb4q06SF5B9QP4x7",
+        "issuer": "https://auth.cccis.com/oauth2/aus9btgruxpYc6pgK4x7",
+        "scopes": "openid email profile offline_access"
+      },
+      "eaasConfig": {
+        "baseUrl": "https://estimate.cccone.com"
+      },
+      "repairMethodsConfig": {
+        "baseUrl": "https://vil.motor.com/connector",
+        "hashkey": "cornucopias"
+      },
+      "cloudServicesConfig": {
+        "baseUrl": "https://services.cccone.com"
+      },
+      "oneCoreConfig": {
+        "baseUrl": "https://services.mycccportal.com/cccone/rf/onecore/"
+      },
+      "pendoConfig": {
+        "key": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJkYXRhY2VudGVyIjoidXMiLCJrZXkiOiI4ODQxMWFjYmFlMjc2MWE1YzJkNjk2ZDkzN2ZhYzhkOTZiYTA4NzYxMjNjMTRkZWY0ODUwOWFjMzNhOGMxMDdlMWI3YzI0YWYxY2FlYzk3MmE2MzJlYWIyODY3MmQ2N2U3MzQ0MDUxZTc4NDk1NzFkNmY3NjAyMDE3OTdiZmIyZjg1ODU2ZmQwYWRhYjk0NTYyODNiNjg0ZjkzMjhjMTFjODA1NDI2OWU3OWViMDY1ZjJiNTRlYjdmZWI3NjY5NDliNzUyMzAxMjBkZDNkNzMwMDc5YmI5Y2I0MWUzMDI2ODEyMjA3ZTNhMTZhN2U2ZGEzNTNkM2Q1NGU2MTYwOGZjNTMxYmJmYWJmNDcxODFiNzVmZjk0MWZkNTYwZTAyODcuMzMwNTQ4YmU0NzY3NmI1YzVlNTMzMTI3NGU0NjVjZDAuNjcyYzI2OTc1Y2NjNTFjYjg0OWNjNjI0ODk2YjliMzdmZmYyN2Q3MTA0YTgzZTkwYWVmNWRjNzNmMzk4YTYwMCJ9.Xm7PqGnEf_x2Gn_wAdioSVQ4qPTvQpWusjlVMho-Zk5l38UlerjKKnOm8Sq3Vu4r4WXkEC_uOJWAmd4vpxAs6DWxnHpVTN126dcE5mSajqj_1Tsk9VLVuGi58I6vGYVatwJjHkJ9p_Mzu52K0Lb8wU5zCaLqzFRHKnpg1PSBJsY"
+      },
+      "partsServiceConfig": {
+        "baseUrl": "https://truepartsws.cccis.com/"
+      },
+      "timeManagementConfig": {
+        "baseUrl": "https://services.cccone.com/api/timemgmt/v1"
+      }
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "diagnosticsProviderName": "OPUS",
+  "diagnosticsProviderId": "316296",
+  "providerTransactionReference": "67eb5ab7-4c4d-467b-8688-85247fee9c96",
+
+  "phase": 0,
+  "scanType": 0,
+  "requestedBy": "William Henry",
+  "requestorComments": "QUARTER PANEL DAMAGE BLIND SPOT AREA LIGHT ON.",
+
+  "deviceId": "3463433",
+  "deviceName": "Mazda M-MDS",
+  "deviceVersion": "PassThru VCI",
+  "deviceFirmware": "1.3.5 VCI",
+
+  "technicianName": "Edward Martinez",
+  "contactNumber": "5554443333",
+  "licenseNumber": "106328",
+
+  "scanStartDateTime": "2023-10-31T05:21:36.801-05:00",
+  "scanCompleteDateTime": "2023-10-31T05:26:36.801-05:00",
+
+  "vin": "1GCGSDEN6H1333023",
+  "vehicleMake": "CHEV",
+  "vehicleModel": "Colorado Z71 Crew Cab",
+  "vehicleYear": 2017,
+  "cccOneRef": "MBM0P",
+  "airbagsDeployed": false,
+  "odometer": 635333,
+  "odometerUnit": 0,
+  "scanTechnicianNotes": "Performed a full pre-repair scan Health Check with the Mazda M-MDS scan tool.\n5 fault codes were reported in 4 modules.\nRecommendations and fault codes listed below.",
+  "scanTechnicianRecommendations": null,
+  "snapshotData": "(TOTAL_TIME) : 21081:14:00\n(TOTAL_DIST) : 11556.801mi\n(IC_VPWR) : 12.25V\n(AAT) : 71.6?F\n(PWR_MODE_KEY) : Ignition On (Position 2)\n(APP_STATUS) : FAIL\n(CFG_STATUS) : Config Error\n(ECT_STATUS) : FAIL\n(RPM_STATUS) : FAIL\n(SHIFT_STATUS) : FAIL\n(VSPD_STATUS) : FAIL",
+  "modules": [
+    {
+      "moduleName": "IMMOBI",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "PCU",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "SMART_ENTRY",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "PGM-FI",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "Transmission",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "SH-AWD",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "C1850-12",
+          "description": "Fail Safe Relay Stuck ON",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U0100-00",
+          "description": "F-CAN Malfunction (Lost Communication with Powertrain Control Module (PCM))",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "TPMS",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "C1821-78",
+          "description": "Right-Front Tire Low Air Pressure",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U0100-00",
+          "description": "F-CAN Malfunction (TPMS Control Unit Lost Communication with ECM/PCM(PGM-FI))",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "ACM",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "ABS/VSA",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "C0010-49",
+          "description": "Inlet Solenoid (Left Front) Circuit Failure",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U3000-49",
+          "description": "ECU Internal Circuit Failure",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "EPS",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "SRS",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "B0001-13",
+          "description": "Open or increased resistance in the drivers airbag first inflator",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "B007A-2B",
+          "description": "Short to another wire harness in the front passengers seat belt outer lap tensioner",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "B0090-87",
+          "description": "No signal from the left front impact sensor",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "Gauges",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "U3000-49",
+          "description": "ECU internal circuit malfunction",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U3000-51",
+          "description": "ECU internal circuit malfunction",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U0121-00",
+          "description": "Gauge control module lost communication with ABS modulator-control unit",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "U0122-00",
+          "description": "Gauge control module lost communication with VSA modulator-control unit",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "MICU",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "PSR",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "ALT",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "BSI",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "METER",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "SMART_K",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "HSS",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "AC",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "BSI_R",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "MSC",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "PW",
+      "scanCompleted": true,
+      "dtc": null
+    }
+  ]
+}

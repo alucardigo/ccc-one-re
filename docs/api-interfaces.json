@@ -1,0 +1,2775 @@
+{
+  "apis": {
+    "CoreLaborAccountsAPI": {
+      "file": "services/accounts/CoreLaborAccountsAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/configuration/v{versionNumber}/{userId}/accounts/labor",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            }
+          ]
+        }
+      ]
+    },
+    "AttachmentRestApi": {
+      "file": "services/attachment/AttachmentRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/attachment/batchAddHeaders",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/attachment/deletePhoto",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "guid"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/attachment/image/{guid}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "guid"
+            },
+            {
+              "type": "path",
+              "name": "guid"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/attachment/thumbnail/{guid}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "guid"
+            },
+            {
+              "type": "path",
+              "name": "guid"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/attachment/document/{guid}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "guid"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/attachment/retakePhoto",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "AttachmentUploadRestApi": {
+      "file": "services/attachment/AttachmentUploadRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "RFMobileMVCAttachment/importPhoto/",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "header",
+              "name": "Authorization"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "RFMobileMVCAttachment/addPhoto2/",
+          "methodName": "?",
+          "returnType": "?",
+          "params": []
+        },
+        {
+          "httpMethod": "POST",
+          "path": "RFMobileMvcAttachment/upload",
+          "methodName": "?",
+          "returnType": "?",
+          "params": []
+        }
+      ]
+    },
+    "AuthenticationRestApi": {
+      "file": "services/authentication/AuthenticationRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/login",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/secure/login",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/logout",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "BeamerAPI": {
+      "file": "services/beamer/BeamerAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "/v{versionNumber}/unread/count",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "userId"
+            },
+            {
+              "type": "query",
+              "name": "filter"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            }
+          ]
+        }
+      ]
+    },
+    "CalendarRestApi": {
+      "file": "services/calendar/CalendarRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/calendar/{repairFacilityId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "repairFacilityId"
+            }
+          ]
+        }
+      ]
+    },
+    "CxpQuickChatApi": {
+      "file": "services/cxpQuickChat/CxpQuickChatApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/qc/v{versionNumber}/chat/{carrierCode}/{claimNumber}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "user"
+            },
+            {
+              "type": "query",
+              "name": "sn"
+            },
+            {
+              "type": "query",
+              "name": "name"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "carrierCode"
+            },
+            {
+              "type": "path",
+              "name": "claimNumber"
+            }
+          ]
+        }
+      ]
+    },
+    "BuildSheetApi": {
+      "file": "services/estimating/BuildSheetApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "/estimating/v{versionNumber}/{sessionId}/vehicles/inspected/apply-buildsheet",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            }
+          ]
+        }
+      ]
+    },
+    "EstimatingApi": {
+      "file": "services/estimating/EstimatingApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "DELETE",
+          "path": "/estimating/v{versionNumber}/{sessionId}/sessions",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/estimating/v{versionNumber}/{sessionId}/vehicles/inspected/options",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/estimating/v{versionNumber}/{sessionId}/attachments",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/estimating/v{versionNumber}/{sessionId}/events",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/estimating/v{versionNumber}/sessions",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "query",
+              "name": "overrideLock"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/vehicles/inspected/options",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "query",
+              "name": "overrideLock"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/estimating/v{versionNumber}/{sessionId}/save",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "query",
+              "name": "overrideLock"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/vehicles/inspected",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/vehicles/inspected/information",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "SubmitFeedbackApi": {
+      "file": "services/feedback/SubmitFeedbackApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/feedback",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "JumpStartApi": {
+      "file": "services/jumpstart/JumpStartApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/jumpstart-stp/4-central-review",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "idempotencyToken"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/estimating/v{versionNumber}/{sessionId}/jumpstart-stp/1-begin",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/jumpstart-stp/3-process",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "/estimating/v{versionNumber}/{sessionId}/jumpstart-stp/2-continue",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "sessionId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "CorePayrollManagementAPI": {
+      "file": "services/payroll/CorePayrollManagementAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/pay-sheets/{workerId}/my-pay",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "repairOrderId"
+            },
+            {
+              "type": "query",
+              "name": "laborAccountId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "paysheetId"
+            },
+            {
+              "type": "query",
+              "name": "payRequestType"
+            },
+            {
+              "type": "query",
+              "name": "otherPayRequestId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/labor-pay-requests/{workerId}/histories",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "repairOrderId"
+            },
+            {
+              "type": "query",
+              "name": "laborAccountId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "paysheetId"
+            },
+            {
+              "type": "query",
+              "name": "payRequestType"
+            },
+            {
+              "type": "query",
+              "name": "otherPayRequestId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/other-pay-requests/{workerId}/histories",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "paysheetId"
+            },
+            {
+              "type": "query",
+              "name": "payRequestType"
+            },
+            {
+              "type": "query",
+              "name": "otherPayRequestId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/pay-requests/{paysheetId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "query",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "repairOrderId"
+            },
+            {
+              "type": "query",
+              "name": "laborAccountId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/pay-sheets/{paysheetId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "query",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "repairOrderId"
+            },
+            {
+              "type": "query",
+              "name": "laborAccountId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "timeCardSessionId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/pay-sheets/{paysheetId}/ro-pay-history",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "repairOrderId"
+            },
+            {
+              "type": "query",
+              "name": "laborAccountId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "paysheetId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "timeCardSessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/time-cards/{timeCardSessionId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "path",
+              "name": "timeCardSessionId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/labor-pay-requests",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/hr-payroll/v{versionNumber}/{userId}/other-pay-requests",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "HRPayrollManagementAPI": {
+      "file": "services/payroll/HRPayrollManagementAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "/api/hrmgmt/v{versionNumber}/contractors/{workerId}/pay-statements/{contractorPaymentId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "contractorPaymentId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/onboard",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/hrmgmt/v{versionNumber}/dashboards/{repairerId}/employee-exceptions",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/payrolls/{workerId}/my-pay",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/paystubs",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "currentPage"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/payment",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "query",
+              "name": "currentPage"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "payPeriod"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/hrmgmt/v{versionNumber}/contractors/{workerId}/pay-statements",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "currentPage"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "payPeriod"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/payrolls/{payPeriod}/employees/{workerId}/paystub",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "payPeriod"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/ssn",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/tax-documents",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "/api/hrmgmt/v{versionNumber}/companies/{repairerId}/employee-components/{workerId}/withholdings",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "workerId"
+            }
+          ]
+        }
+      ]
+    },
+    "ReferenceDataRestApi": {
+      "file": "services/referenceData/ReferenceDataRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/referenceData",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "CoreRepairerSettingsAPI": {
+      "file": "services/repairerSettings/CoreRepairerSettingsAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/repairer-setting/v{versionNumber}/{userId}/repairer/{repairerId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "repairerId"
+            },
+            {
+              "type": "path",
+              "name": "userId"
+            }
+          ]
+        }
+      ]
+    },
+    "TotalLossRestApi": {
+      "file": "services/totalLoss/TotalLossRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "PUT",
+          "path": "api/rfmobile/prediction/totalloss",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "UpdatePhotoRestApi": {
+      "file": "services/user_profile_service/UpdatePhotoRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/worker/updatePhoto",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "VehicleApi": {
+      "file": "services/vehicle/VehicleApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "/api/vehicle/v{versionNumber}/standardvehicles/{standardVehicleId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "standardVehicleId"
+            },
+            {
+              "type": "query",
+              "name": "vin"
+            },
+            {
+              "type": "query",
+              "name": "buildSheetsEnabled"
+            },
+            {
+              "type": "query",
+              "name": "carrierCode"
+            },
+            {
+              "type": "query",
+              "name": "claimId"
+            },
+            {
+              "type": "query",
+              "name": "bsRequestApp"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/vehicle/v{versionNumber}/standardvehicles",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "vin"
+            },
+            {
+              "type": "query",
+              "name": "buildSheetsEnabled"
+            },
+            {
+              "type": "query",
+              "name": "carrierCode"
+            },
+            {
+              "type": "query",
+              "name": "claimId"
+            },
+            {
+              "type": "query",
+              "name": "bsRequestApp"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            }
+          ]
+        }
+      ]
+    },
+    "VehicleOptionsApi": {
+      "file": "services/vehicleOption/VehicleOptionsApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "/api/vehicle/v{versionNumber}/vehicleoptiongroups",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "SetCode"
+            },
+            {
+              "type": "query",
+              "name": "OptionGroupCode"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "standardVehicleId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "/api/vehicle/v{versionNumber}/standardvehicles/{standardVehicleId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "versionNumber"
+            },
+            {
+              "type": "path",
+              "name": "standardVehicleId"
+            }
+          ]
+        }
+      ]
+    },
+    "VinDecodeRestApi": {
+      "file": "services/vinDecode/VinDecodeRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/decodeVin",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "WorkerRestAPI": {
+      "file": "services/worker/WorkerRestAPI.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/worker/{repairFacilityID}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "repairFacilityID"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "api/rfmobile/worker",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "DiagnosticScanRestApi": {
+      "file": "services/workfile/DiagnosticScanRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/scans/{reportId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "repairFacilityID"
+            },
+            {
+              "type": "query",
+              "name": "phaseFlags"
+            },
+            {
+              "type": "query",
+              "name": "typeFlags"
+            },
+            {
+              "type": "query",
+              "name": "assignedToUser"
+            },
+            {
+              "type": "query",
+              "name": "searchTerms"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/scans",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "query",
+              "name": "repairFacilityID"
+            },
+            {
+              "type": "query",
+              "name": "phaseFlags"
+            },
+            {
+              "type": "query",
+              "name": "typeFlags"
+            },
+            {
+              "type": "query",
+              "name": "assignedToUser"
+            },
+            {
+              "type": "query",
+              "name": "searchTerms"
+            }
+          ]
+        }
+      ]
+    },
+    "NotesRestApi": {
+      "file": "services/workfile/NotesRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/addnote",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "TasksRestApi": {
+      "file": "services/workfile/TasksRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfiles/{workfileId}/tasks",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workfileId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/tasks",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "path",
+              "name": "workfileId"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/tasks/{taskId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "path",
+              "name": "workfileId"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "api/rfmobile/workfiles/{workfileId}/tasks/{taskId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workfileId"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "PUT",
+          "path": "api/rfmobile/tasks/{taskId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "taskId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "WorkFileRestApi": {
+      "file": "services/workfile/WorkFileRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfile/{workFileId}/estimate",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfile/{workFileId}/partstatus",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfile/{workFileId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "laborAssignmentId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfile/{workFileId}/workorders",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "laborAssignmentId"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfile/{workFileId}/workorder/{laborAssignmentId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "workFileId"
+            },
+            {
+              "type": "path",
+              "name": "laborAssignmentId"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/phase",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/updateSopItem",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/update2",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            },
+            {
+              "type": "body"
+            }
+          ]
+        },
+        {
+          "httpMethod": "POST",
+          "path": "api/rfmobile/workfile/updateWithLock",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "body"
+            }
+          ]
+        }
+      ]
+    },
+    "WorkFileSearchRestApi": {
+      "file": "services/workfile/WorkFileSearchRestApi.java",
+      "endpoints": [
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfiles/{repairFacilityId}/assigned",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "repairFacilityId"
+            },
+            {
+              "type": "path",
+              "name": "repairFacilityId"
+            }
+          ]
+        },
+        {
+          "httpMethod": "GET",
+          "path": "api/rfmobile/workfiles/{repairFacilityId}",
+          "methodName": "?",
+          "returnType": "?",
+          "params": [
+            {
+              "type": "path",
+              "name": "repairFacilityId"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "constants": {
+    "AppPermissions": {
+      "PERMISSION_REQUEST_TITLE": "Permission Denied",
+      "CAMERA_PERMISSION_ERROR": "Please allow CCC ONE to access your camera from Settings on your device.",
+      "CAMERA_PERMISSION_ERROR_TITLE": "Unable to use Camera",
+      "PERMISSION_REQUEST_REASON": "Storage access is required to save a copy of photo to gallery.",
+      "NOTIFICATION_PERMISSION_ERROR": "Please allow CCC ONE to send notifications to your device.",
+      "NOTIFICATION_PERMISSION_ERROR_TITLE": "Unable to receive Notifications"
+    },
+    "EventNames": {
+      "EVENT_NAME_ADDITIONAL_PHOTO_CAPTURED_COUNT": "additional_photo_captured_count",
+      "EVENT_NAME_ADDITIONAL_PHOTO_CAPTURED_DURATION": "additional_photo_captured_duration_time_sec",
+      "EVENT_NAME_ADD_CAMERA_PHOTO_SELECTED": "menu_add_camera_photo_selected",
+      "EVENT_NAME_ADD_FILTER_SELECTED_ALL": "parts_all_filter_selected",
+      "EVENT_NAME_ADD_FILTER_SELECTED_NOT_ORDERED": "parts_not_ordered_filter_selected",
+      "EVENT_NAME_ADD_FILTER_SELECTED_ORDERED": "parts_ordered_filter_selected",
+      "EVENT_NAME_ADD_FILTER_SELECTED_RECEIVED": "parts_received_filter_selected",
+      "EVENT_NAME_ADD_LIBRARY_PHOTO_SELECTED": "menu_add_library_photo_selected",
+      "EVENT_NAME_ADD_NOTE_SELECTED": "menu_add_note_selected",
+      "EVENT_NAME_ADD_TASK_BUTTON_SELECTED": "add_task_button_selected",
+      "EVENT_NAME_ADD_TASK_SELECTED": "menu_add_task_selected",
+      "EVENT_NAME_ADD_VIN_FROM_MENU_SELECTED": "menu_vinscan_selected",
+      "EVENT_NAME_ALL_WORKFILES_SELECTED": "all_workfiles_selected",
+      "EVENT_NAME_BEAMER_API_ERROR": "error_beamer_api",
+      "EVENT_NAME_BUILD_SHEET_APPLY_NOT_USED": "bs_apply_not_used",
+      "EVENT_NAME_BUILD_SHEET_APPLY_SUCCESS": "bs_apply_success",
+      "EVENT_NAME_BUILD_SHEET_DOWNLOADING": "bs_downloading",
+      "EVENT_NAME_BUILD_SHEET_ERROR_APPLY": "bs_error_try_apply",
+      "EVENT_NAME_BUILD_SHEET_ERROR_DECODED": "bs_error_decode",
+      "EVENT_NAME_BUILD_SHEET_VIN_DECODED": "bs_vin_decoded",
+      "EVENT_NAME_BUILD_SHEET_VIN_NOT_CONFIDENT": "bs_vin_not_confident",
+      "EVENT_NAME_CALIBRATION_CANCELLED": "calibration_cancelled",
+      "EVENT_NAME_CALIBRATION_CLOSE": "calibration_close",
+      "EVENT_NAME_CALIBRATION_DURATION": "diagnosticCalibrations_duration",
+      "EVENT_NAME_CALIBRATION_RUN": "calibration_run",
+      "EVENT_NAME_CALIBRATION_SUCCESS": "calibration_success",
+      "EVENT_NAME_CAMERA_INTERRUPTED": "camera_interrupted",
+      "EVENT_NAME_CCCNEWS_LINK_SELECTED": "CCC_news_link_selected",
+      "EVENT_NAME_CLEAR_CANCELLED": "clear_cancelled",
+      "EVENT_NAME_CLEAR_CLOSE": "clear_close",
+      "EVENT_NAME_CLEAR_DURATION": "clear_duration",
+      "EVENT_NAME_CLEAR_LAUNCH": "clear_launch",
+      "EVENT_NAME_CLEAR_NO_SCAN": "no_scan_after_clear",
+      "EVENT_NAME_CLEAR_SUCCESS": "clear_success",
+      "EVENT_NAME_CODESCAN_CLOSE": "codescan_close",
+      "EVENT_NAME_CODESCAN_HANG": "hang",
+      "EVENT_NAME_CODESCAN_LAUNCH": "codescan_launch",
+      "EVENT_NAME_CODESCAN_RESTORED": "scan_restored",
+      "EVENT_NAME_CONDITION_SELECTED": "condition_selected",
+      "EVENT_NAME_CONTACT_CUSTOMER_SELECTED": "menu_contact_customer_selected",
+      "EVENT_NAME_CONTACT_VIEWED": "contact_viewed",
+      "EVENT_NAME_CREATE_WORKFILE_BUTTON_PRESSED": "create_workfile_selected",
+      "EVENT_NAME_DELETED_PHOTO": "photo_deleted",
+      "EVENT_NAME_DIAGNOSTICSCAN_CANCELLED": "diagnosticscan_cancelled",
+      "EVENT_NAME_DIAGNOSTICSCAN_CLOSE": "diagnosticscan_close",
+      "EVENT_NAME_DIAGNOSTICSCAN_DURATION": "diagnosticscan_duration",
+      "EVENT_NAME_DIAGNOSTICSCAN_LAUNCH": "diagnosticscan_launch",
+      "EVENT_NAME_DIAGNOSTICSCAN_SUCCESS": "diagnosticscan_success",
+      "EVENT_NAME_DIAGNOSTIC_DTC_LINK_SELECTED": "dtc_link_selected",
+      "EVENT_NAME_DIAGNOSTIC_REPORT_SELECTED": "diagnostics_report_selected",
+      "EVENT_NAME_DRIVE_STATUS_SELECTED": "drive_status_selected",
+      "EVENT_NAME_EDIT_MY_ACCOUNT": "edit",
+      "EVENT_NAME_EMAIL_SENT": "email_sent",
+      "EVENT_NAME_ERROR_DISPLAYED": "error_displayed",
+      "EVENT_NAME_ERROR_FAILED_TO_ADD_PHOTO": "failed_to_add_photo_event",
+      "EVENT_NAME_ERROR_INTERNET_CONNECTION": "unable_to_connect_to_the_internet",
+      "EVENT_NAME_ERROR_INVALID_SESSION": "invalid_session",
+      "EVENT_NAME_ERROR_INVALID_USER_NAME_PASSWORD": "invalid_user_name_password",
+      "EVENT_NAME_ERROR_UNABLE_TO_ADD_NOTE": "unable_to_add_note",
+      "EVENT_NAME_ERROR_UNABLE_TO_LOGIN": "unable_to_login",
+      "EVENT_NAME_ERROR_VIN_INVALID_PATTERN_MATCH": "VIN_not_match_any_valid_pattern",
+      "EVENT_NAME_ERROR_VIN_UNABLE_TO_DECODE": "unable_to_decode_VIN",
+      "EVENT_NAME_EXTERIOR_COLOR_CHANGED": "exterior_color_changed",
+      "EVENT_NAME_EXTERIOR_PAINT_CODE_CHANGED": "exterior_paint_code_changed",
+      "EVENT_NAME_EXTERIOR_TRIM_CODE_CHANGED": "exterior_trim_code_changed",
+      "EVENT_NAME_FASTID_INTRO_COMPLETED": "wizard_complete",
+      "EVENT_NAME_FASTID_LEARN_MORE": "learn_more_selected",
+      "EVENT_NAME_FASTID_SELECTED": "fast_id_selected",
+      "EVENT_NAME_FAST_ID_CAPTURE_TIME": "fast_id_capture_time",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_COMPLETE_DURATION": "fast_photo_wizard_complete_duration_time_sec",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_ENTER": "fast_photo_wizard_enter",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_EXIT": "fast_photo_wizard_exit",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_EXIT_COMPLETE": "fast_photo_wizard_exit_complete",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_EXIT_INCOMPLETE": "fast_photo_wizard_exit_incomplete",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_EXIT_PHOTO_COUNT": "fast_photo_wizard_exit_photo_count",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_INCOMPLETE_DURATION": "fast_photo_wizard_incomplete_duration_time_sec",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_MANUAL_NAV_BACKWARD": "fast_photo_wizard_manual_nav_backward",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_MANUAL_NAV_FORWARD": "fast_photo_wizard_manual_nav_forward",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_PHOTO_CAPTURE": "fast_photo_wizard_photo_capture",
+      "EVENT_NAME_FAST_PHOTO_WIZARD_PHOTO_RETAKE": "fast_photo_wizard_photo_retake",
+      "EVENT_NAME_FEEDBACK_SUBMITTED": "feedback_submitted",
+      "EVENT_NAME_FUEL_GAUGE_ENTERED": "fuel_gauge_entered",
+      "EVENT_NAME_INSURED_CLAIMANT_CHANGED": "owner_insured_claimant_changed",
+      "EVENT_NAME_INTERIOR_COLOR_CHANGED": "interior_color_changed",
+      "EVENT_NAME_INTERIOR_PRODUCTION_DATE_ENTERED": "interior_production_date_entered",
+      "EVENT_NAME_JUMPSTART_CLOSE_BUILDING_ESTIMATE": "js_close_building_est",
+      "EVENT_NAME_JUMPSTART_CLOSE_LOADING_PARTS": "js_close_loading_parts",
+      "EVENT_NAME_JUMPSTART_CLOSE_LOADING_QUESTIONS": "js_close_loading_questions",
+      "EVENT_NAME_JUMPSTART_CLOSE_SAVE_ERROR": "js_close_save_error",
+      "EVENT_NAME_JUMPSTART_CLOSE_VIEWING_PARTS": "js_close_viewing_parts",
+      "EVENT_NAME_JUMPSTART_ERROR_BUILD_ESTIMATE": "js_error_build_estimate",
+      "EVENT_NAME_JUMPSTART_ERROR_CENTRAL_REVIEW": "js_error_central_review",
+      "EVENT_NAME_JUMPSTART_ERROR_PARTS": "js_error_parts",
+      "EVENT_NAME_JUMPSTART_ERROR_QUESTIONS": "js_error_questions",
+      "EVENT_NAME_JUMPSTART_ERROR_SAVE_END": "js_error_save_end",
+      "EVENT_NAME_JUMPSTART_NO_ESTIMATE_LINES": "js_no_estimate_lines",
+      "EVENT_NAME_JUMPSTART_PART_REMOVED": "js_part_removed",
+      "EVENT_NAME_JUMPSTART_PART_REPAIR": "js_part_repair",
+      "EVENT_NAME_JUMPSTART_PART_REPLACE": "js_part_replace",
+      "EVENT_NAME_JUMPSTART_POI_SELECTED": "js_poi_selected",
+      "EVENT_NAME_JUMPSTART_PREDICTIONS_AVAILABLE": "js_predictions_available",
+      "EVENT_NAME_JUMPSTART_PREDICTIONS_EMPTY": "js_predictions_empty",
+      "EVENT_NAME_JUMPSTART_QUESTION_ANSWERED": "js_question_answered",
+      "EVENT_NAME_JUMPSTART_QUESTION_GRAPHIC": "js_question_graphic",
+      "EVENT_NAME_JUMPSTART_STARTED": "js_started",
+      "EVENT_NAME_JUMPSTART_SUCCESS": "js_success",
+      "EVENT_NAME_JUMPSTART_WORKFILE_INVALID": "js_workfile_invalid",
+      "EVENT_NAME_LICENSE_PLATE_ENTERED": "license_plate_entered",
+      "EVENT_NAME_LICENSE_PLATE_EXPIRATION_ENTERED": "license_plate_expires_entered",
+      "EVENT_NAME_LICENSE_STATE_CHANGED": "license_state_changed",
+      "EVENT_NAME_LOCAL_LOGIN": "local_login",
+      "EVENT_NAME_LOCATION_CHANGED": "location_changed",
+      "EVENT_NAME_LOGIN": "login",
+      "EVENT_NAME_LOGOUT": "logout",
+      "EVENT_NAME_MENU_CARWISE_SELECTED": "carwise_selected",
+      "EVENT_NAME_MENU_DIAGNOSTICS_SELECTED": "diagnostics_selected",
+      "EVENT_NAME_MENU_EDIT_SELECTED": "edit_selected",
+      "EVENT_NAME_MENU_HELP_SELECTED": "help_selected",
+      "EVENT_NAME_MENU_HOME_SELECTED": "home_selected",
+      "EVENT_NAME_MENU_INVOICES_SELECTED": "invoice_selected",
+      "EVENT_NAME_MENU_KPIS_SELECTED": "KPIs_selected",
+      "EVENT_NAME_MENU_LEGAL_SELECTED": "legal_selected",
+      "EVENT_NAME_MENU_MY_ACCOUNT_SELECTED": "my_account_selected",
+      "EVENT_NAME_MENU_MY_PAY_SELECTED": "my_pay_selected",
+      "EVENT_NAME_MENU_SETTINGS_SELECTED": "settings_selected",
+      "EVENT_NAME_MENU_VIN_ADDED": "menu_vin_added",
+      "EVENT_NAME_MY_PAY_CONTRACTOR_SETUP": "mp_pay_c_setup",
+      "EVENT_NAME_MY_PAY_DISCREPANCY": "mp_discrepancy",
+      "EVENT_NAME_MY_PAY_ERROR_CONTRACTOR_SETUP": "mp_error_c_setup",
+      "EVENT_NAME_MY_PAY_ERROR_EXCEPTION": "mp_error_exce",
+      "EVENT_NAME_MY_PAY_ERROR_HISTORY": "mp_error_history",
+      "EVENT_NAME_MY_PAY_ERROR_HIST_PAGE": "mp_error_hist_page",
+      "EVENT_NAME_MY_PAY_ERROR_PAY": "mp_error_pay",
+      "EVENT_NAME_MY_PAY_ERROR_PAYSTUB": "mp_error_paystub",
+      "EVENT_NAME_MY_PAY_ERROR_PREFERENCES": "mp_error_preferences",
+      "EVENT_NAME_MY_PAY_ERROR_SSN": "mp_error_ssn",
+      "EVENT_NAME_MY_PAY_ERROR_TAX_DOCS": "mp_error_tax_docs",
+      "EVENT_NAME_MY_PAY_ERROR_WITHHOLDINGS": "mp_error_withholdings",
+      "EVENT_NAME_MY_PAY_LOADED": "mp_loaded",
+      "EVENT_NAME_MY_PAY_PAY_HISTORY": "mp_pay_history",
+      "EVENT_NAME_MY_PAY_PAY_HIST_PAGE": "mp_pay_hist_page",
+      "EVENT_NAME_MY_PAY_PAY_PREFERENCE": "mp_pay_preference",
+      "EVENT_NAME_MY_PAY_TAX_DOCUMENTS": "mp_tax_documents",
+      "EVENT_NAME_MY_PAY_TAX_WITHOLDINGS": "mp_tax_witholdings",
+      "EVENT_NAME_MY_PAY_VIEW_PAYSTUB": "mp_view_paystub",
+      "EVENT_NAME_MY_PAY_VIEW_SSN": "mp_ssn",
+      "EVENT_NAME_MY_WORKFILES_SELECTED": "my_workfiles_selected",
+      "EVENT_NAME_NOTE_ADDED_EVENT": "note_added",
+      "EVENT_NAME_ODOMETER_ENTERED": "odometer_entered",
+      "EVENT_NAME_OPTIONS_SAVED": "options_saved",
+      "EVENT_NAME_OUTGOING_PHONE_CALL": "outgoing_phone_call",
+      "EVENT_NAME_PAYASSIGNMENT_LOADERROR": "mp_error_ps_assign",
+      "EVENT_NAME_PAYHISTORY_LOADERROR": "mp_error_ps_history",
+      "EVENT_NAME_PAYREQUEST_ADD": "mp_pr_add",
+      "EVENT_NAME_PAYREQUEST_ADJUSTMENT": "mp_pr_payadjust",
+      "EVENT_NAME_PAYREQUEST_CREATED": "mp_pr_created",
+      "EVENT_NAME_PAYREQUEST_CREATEERROR": "mp_error_pr_create",
+      "EVENT_NAME_PAYREQUEST_GETREQUESTSERROR": "mp_error_pr",
+      "EVENT_NAME_PAYREQUEST_HISTORY": "mp_pr_history",
+      "EVENT_NAME_PAYREQUEST_HISTORYERROR": "mp_error_pr_history",
+      "EVENT_NAME_PAYSHEET_LOADED": "mp_ps_full",
+      "EVENT_NAME_PAYSHEET_LOADERROR": "mp_error_paysheet",
+      "EVENT_NAME_PAYTIMECARD_LOADERROR": "mp_error_ps_timecard",
+      "EVENT_NAME_PAY_ASSIGNMENT": "mp_ps_assign",
+      "EVENT_NAME_PAY_HISTORY": "mp_ps_history",
+      "EVENT_NAME_PAY_TIMECARD": "mp_ps_timecard",
+      "EVENT_NAME_PHOTO_CAPTURED": "photo_captured",
+      "EVENT_NAME_PHOTO_CAPTURED_CAMERA_BRIGHTNESS_CHANGED": "photo_captured_brightness_modified",
+      "EVENT_NAME_PHOTO_CAPTURED_CAMERA_FLASH": "photo_captured_flash",
+      "EVENT_NAME_PHOTO_CAPTURED_CAMERA_ZOOM": "photo_captured_zoomed",
+      "EVENT_NAME_PHOTO_CAPTURED_METHOD": "photo_captured_method",
+      "EVENT_NAME_PHOTO_IMPORTED_FROM_LIBRARY": "photo_imported_from_library_count",
+      "EVENT_NAME_PHOTO_LAUNCHED_SOURCE": "photo_launched_source",
+      "EVENT_NAME_PHOTO_NAME_CHANGED": "photo_name_changed",
+      "EVENT_NAME_PHOTO_RETAKEN": "photo_retaken",
+      "EVENT_NAME_PIN_RESET": "reset_pin",
+      "EVENT_NAME_POI_SELECTED": "poi_selected",
+      "EVENT_NAME_PTL_ERROR": "ptl_error",
+      "EVENT_NAME_PTL_FOUND": "ptl_result_found",
+      "EVENT_NAME_PTL_REQUESTED": "ptl_requested",
+      "EVENT_NAME_PTL_VIEWED": "ptl_viewed",
+      "EVENT_NAME_PUSH_NOTIFICATION_CLICK": "not_click",
+      "EVENT_NAME_PUSH_NOTIFICATION_CLICK_OUTSIDE_HOME": "not_click_noaction",
+      "EVENT_NAME_PUSH_NOTIFICATION_IN_APP": "not_inapp",
+      "EVENT_NAME_QUICKCHAT_LAUNCH": "quickchat_launch",
+      "EVENT_NAME_QUICK_NAV_KPI_SELECTED": "KPIs_button_selected",
+      "EVENT_NAME_QUICK_NAV_VIN_SCAN_SELECTED": "scan_button_selected",
+      "EVENT_NAME_RECENT_SEARCH_TERM_SELECTED": "recent_search_option_selected",
+      "EVENT_NAME_RECENT_WORKFILES_SELECTED": "recent_workfiles_home_selected",
+      "EVENT_NAME_REPAIR_METHODS_CLOSE_LOAD": "rm_close_during_load",
+      "EVENT_NAME_REPAIR_METHODS_DETAIL_WEB_ERROR": "rm_error_show_details",
+      "EVENT_NAME_REPAIR_METHODS_FROM_MENU_SELECTED": "menu_repair_methods_selected",
+      "EVENT_NAME_REPAIR_METHODS_MODEL_SELECT": "rm_model_select",
+      "EVENT_NAME_REPAIR_METHODS_SEARCH": "rm_search",
+      "EVENT_NAME_REPAIR_METHODS_SHOW_DETAILS": "rm_show_details",
+      "EVENT_NAME_REPAIR_METHODS_START": "rm_start",
+      "EVENT_NAME_REPAIR_METHODS_TIMEOUT_ERROR": "rm_error_timeout",
+      "EVENT_NAME_REPAIR_METHODS_WEB_ERROR": "rm_error_web",
+      "EVENT_NAME_REPAIR_PLAN_PHASE_COMPLETED": "repair_plan_phase_completed",
+      "EVENT_NAME_REPAIR_PLAN_REPAIRS_COMPLETED": "repair_plan_repairs_completed",
+      "EVENT_NAME_REPAIR_PLAN_REPAIRS_STARTED": "repair_plan_repairs_started",
+      "EVENT_NAME_REPAIR_PLAN_VEHICLE_ARRIVED": "repair_plan_vehicle_arrived",
+      "EVENT_NAME_REPAIR_PLAN_VEHICLE_DELIVERED": "repair_plan_vehicle_delivered",
+      "EVENT_NAME_REVIEW_POSTPONED": "app_review_postponed",
+      "EVENT_NAME_REVIEW_SATISFACTION_RESULT": "app_review_satisfaction_result",
+      "EVENT_NAME_SAVE_MY_ACCOUNT": "save",
+      "EVENT_NAME_SAVE_MY_ACCOUNT_ERROR": "error_save",
+      "EVENT_NAME_SEARCH_RECENT_WORKFILES_SELECTED": "recent_workfiles_search_selected",
+      "EVENT_NAME_SEARCH_TEXT_BOX": "search_workfiles_text_box",
+      "EVENT_NAME_SEARCH_TEXT_BOX_BY_EVENT": "search_by",
+      "EVENT_NAME_SPANISH_CHECKLIST_ENABLED": "spanish_checklist_enabled",
+      "EVENT_NAME_TASK_CANCELLED": "task_cancelled",
+      "EVENT_NAME_TASK_CHANGED": "task_changed",
+      "EVENT_NAME_TASK_COMPLETED": "task_completed",
+      "EVENT_NAME_TASK_CREATED": "task_created",
+      "EVENT_NAME_TASK_REOPENED": "task_reopened",
+      "EVENT_NAME_TECH_USER_SCAN_SELECTED": "tech_user_selected_scan",
+      "EVENT_NAME_TEXT_MSG_SENT": "text_message_sent",
+      "EVENT_NAME_TIMECLOCK_CLOCKIN_START": "tc_clockin_start",
+      "EVENT_NAME_USER_AUTHENTICATED_EVENT": "user_authenticated",
+      "EVENT_NAME_VEHICLES_IN_TODAY_SELECTED": "vehicles_in_today_selected",
+      "EVENT_NAME_VEHICLES_ONSITE_SELECTED": "vehicles_on_site_selected",
+      "EVENT_NAME_VEHICLES_OUT_TODAY_SELECTED": "vehicles_out_today_selected",
+      "EVENT_NAME_VEHICLE_MANUAL_VIN_ENTRY": "manual_vin_entry",
+      "EVENT_NAME_VEHICLE_OPTION_ERROR_LOADING": "vo_error_loading",
+      "EVENT_NAME_VEHICLE_OPTION_ERROR_VER": "vo_error_ver",
+      "EVENT_NAME_VEHICLE_OPTION_LOADED": "vo_loaded",
+      "EVENT_NAME_VEHICLE_OPTION_VER_CLICK": "vo_ver_click",
+      "EVENT_NAME_VEHICLE_OPTION_VER_PRINT": "vo_ver_print",
+      "EVENT_NAME_VEHICLE_VIN_ADDED": "vin_added",
+      "EVENT_NAME_VEHICLE_VIN_CAPTURE_TIME": "vin_scan_capture_time",
+      "EVENT_NAME_VEHICLE_VIN_OCR_CORRECTED": "ocr_corrected",
+      "EVENT_NAME_VEHICLE_VIN_SCAN_BUTTON_SELECTED": "vinscan_selected",
+      "EVENT_NAME_VEHICLE_VIN_SCAN_FRAME_PROCESSING_TIME": "vin_scan_frame_processing",
+      "EVENT_NAME_WORKER_PHOTO_CAPTURED": "worker_photo_captured",
+      "EVENT_NAME_WORKER_PHOTO_DELETED": "worker_photo_deleted",
+      "EVENT_NAME_WORKER_PHOTO_RETAKEN": "worker_photo_retaken",
+      "EVENT_NAME_WORKER_PHOTO_VIEWED": "worker_photo_viewed",
+      "EVENT_NAME_WORKFILE_CHECKLIST_ITEM_CHANGED": "checklist_item_changed",
+      "EVENT_NAME_WORKFILE_CHECKLIST_ITEM_COMPLETED": "checklist_item_completed",
+      "EVENT_NAME_WORKFILE_CREATED": "workfile_created",
+      "EVENT_NAME_WORKFILE_LAUNCHED": "workfile_launched",
+      "EVENT_NAME_WORKFILE_LOCKED_DIALOG": "workfile_locked_dialog",
+      "EVENT_NAME_WORKFILE_SAVED": "workfile_saved",
+      "EVENT_NAME_WORKSHEET_LOADED": "mp_ps_limited",
+      "EVENT_NAME_WORK_ORDER_VIEWED": "work_order_viewed",
+      "TRACE_NAME_JUMPSTART_COMPLETED": "jumpstart_completed",
+      "EVENT_CATEGORY_ACCOUNT": "Account",
+      "EVENT_CATEGORY_APP_REVIEW": "App Review",
+      "EVENT_CATEGORY_DIAGNOSTICS": "Diagnostics",
+      "EVENT_CATEGORY_DIAGNOSTIC_LIVE_SCAN": "Diagnostic LiveScan",
+      "EVENT_CATEGORY_ESTIMATE": "Estimate",
+      "EVENT_CATEGORY_FASTID": "Fast ID",
+      "EVENT_CATEGORY_FEEDBACK": "Feedback",
+      "EVENT_CATEGORY_NAME_APPLICATION": "Application",
+      "EVENT_CATEGORY_NAME_AUTHENTICATION": "Authentication",
+      "EVENT_CATEGORY_NAME_ERROR": "Error",
+      "EVENT_CATEGORY_NAME_ERROR_AUTHENTICATION": "Error_Authentication",
+      "EVENT_CATEGORY_NAME_ERROR_GENERAL": "Error_General",
+      "EVENT_CATEGORY_NAME_ERROR_NETWORK": "Error_Network",
+      "EVENT_CATEGORY_NAME_ERROR_NOTES": "Error_Notes",
+      "EVENT_CATEGORY_NAME_ERROR_PHOTO": "Error_Photo",
+      "EVENT_CATEGORY_NAME_ERROR_VINDECODE": "Error_VIN_Decode",
+      "EVENT_CATEGORY_NAME_HOME": "Home",
+      "EVENT_CATEGORY_NAME_MENU": "Menu",
+      "EVENT_CATEGORY_NAME_NOTES": "Notes",
+      "EVENT_CATEGORY_NAME_OVERVIEW": "Overview",
+      "EVENT_CATEGORY_NAME_PHOTOS": "Photos",
+      "EVENT_CATEGORY_NAME_REPAIR_PLAN": "Repair Plan",
+      "EVENT_CATEGORY_NAME_SEARCH": "Search",
+      "EVENT_CATEGORY_NAME_SETTINGS": "Settings",
+      "EVENT_CATEGORY_NAME_VEHICLE": "Vehicle",
+      "EVENT_CATEGORY_NAME_WORKFILE": "Workfile",
+      "EVENT_CATEGORY_NAME_WORKFILE_CHECKLIST": "Checklist",
+      "EVENT_CATEGORY_NAME_WORKFILE_PARTS": "Parts",
+      "EVENT_CATEGORY_NAME_WORKFILE_TASKS": "Task",
+      "EVENT_CATEGORY_NAME_WORKFILE_WORK_ORDERS": "Work Orders",
+      "EVENT_CATEGORY_PAY": "Pay",
+      "EVENT_CATEGORY_PUSH_NOTIFICATION": "Notification",
+      "EVENT_CATEGORY_REPAIR_METHODS": "Repair Methods",
+      "EVENT_CATEGORY_SCREENS": "Screens",
+      "EVENT_CATEGORY_VEHICLE_OPTIONS": "Options",
+      "EVENT_CATEGORY_VIN_SCAN": "VIN Scan"
+    },
+    "PerfTraceNames": {
+      "CAMERA_PHOTO_CAPTURE": "camera_photo_capture",
+      "WORKFILE_ACTIVITY_RENDER": "workfile_activity_render",
+      "WORKFILE_FULL_LOAD": "workfile_full_load",
+      "WORKFILE_NETWORK_REQUEST": "workfile_network_request",
+      "WORKFILE_SAVE_EAAS": "workfile_save_eaas",
+      "WORKFILE_SAVE_RFCLOUD": "workfile_save_cloud"
+    },
+    "ScreenNames": {
+      "SCREEN_NAME_DIAGNOSTIC": "diagnostic_screen",
+      "SCREEN_NAME_ERROR": "error_screen",
+      "SCREEN_NAME_FASTID": "fast_id_screen",
+      "SCREEN_NAME_FASTID_INTRO": "fast_id_introduction_screen",
+      "SCREEN_NAME_HOME": "home_screen",
+      "SCREEN_NAME_KPI_DASHBOARD": "KPI_dashboard_screen",
+      "SCREEN_NAME_LEGAL": "legal_screen",
+      "SCREEN_NAME_LOGIN": "login_screen",
+      "SCREEN_NAME_MYACCOUNT": "my_account_screen",
+      "SCREEN_NAME_MYPAY": "my_pay_screen",
+      "SCREEN_NAME_NAVIGATION_MENU": "hamburger_menu_screen",
+      "SCREEN_NAME_PASSCODE": "pin_code_screen",
+      "SCREEN_NAME_SEARCH_FILTER": "search_filter_screen",
+      "SCREEN_NAME_SEARCH_RESULTS": "search_results_screen",
+      "SCREEN_NAME_SETTINGS": "settings_screen",
+      "SCREEN_NAME_VIN_WIZARD": "vin_wizard_screen",
+      "SCREEN_NAME_WORKFILE_CHECKLIST": "workfile_checklist_screen",
+      "SCREEN_NAME_WORKFILE_ESTIMATE": "workfile_estimate_screen",
+      "SCREEN_NAME_WORKFILE_NOTES": "workfile_notes_screen",
+      "SCREEN_NAME_WORKFILE_OVERVIEW": "workfile_overview_screen",
+      "SCREEN_NAME_WORKFILE_PARTS": "workfile_parts_screen",
+      "SCREEN_NAME_WORKFILE_PHOTOS": "workfile_photos_screen",
+      "SCREEN_NAME_WORKFILE_REPAIR_PLAN": "workfile_repair_plan_screen",
+      "SCREEN_NAME_WORKFILE_TASKS": "workfile_tasks_screen",
+      "SCREEN_NAME_WORKFILE_VEHICLE": "workfile_vehicle_screen",
+      "SCREEN_NAME_WORKFILE_WORK_ORDERS": "workfile_work_orders_screen"
+    },
+    "SettingKeys": {
+      "AppInstallationID": "AppInstallationID.settingKey",
+      "DidMigrateInsecureCacheFilesToSecure": "DidMigrateInsecureCacheFilesToSecure.settingKey",
+      "DidMigrate_BackgroundTaskToService": "DidMigrate_BackgroundTaskToService.settingKey",
+      "DidMigrate_ErrorReport": "DidMigrate_ErrorReport.settingKey",
+      "DidMigrate_v1_1_16_AuthenticationInfo": "DidMigrate_v1_1_16_AuthenticationInfo.settingKey",
+      "DidRunBiometricAuthenticationSetup": "DidRunBiometricSetup.settingKey",
+      "InstalledAppVersion": "InstalledAppVersion.settingKey",
+      "IsBiometricAuthenticationEnabled": "isBiometricAuthenticationEnabled.settingKey",
+      "SelectedEndpointName": "SelectedEndpointName.settingKey",
+      "AppReviewDate": "AppReviewDate.userSettingKey",
+      "DidShowChecklistSpanishOption": "DidShowChecklistSpanishOption.userSettingKey",
+      "DidShowFastIdIntro": "DidShowFastIdIntro.userSettingKey",
+      "DoNotShowCheckIntro": "DoNotShowCheckIntro.settingsKey",
+      "IsChecklistSpanishEnabled": "IsChecklistSpanishEnabled.userSettingKey",
+      "IsDiagnosticMockDataEnabled": "IsDiagnosticMockDataEnabled.userSettingKey",
+      "IsErrorReportEnabled": "IsErrorReportEnabled.settingKey",
+      "IsFusionAICameraSoundOn": "IsFusionAICameraSoundOn.userSettingKey",
+      "IsHttpInterceptorEnabled": "IsHttpInterceptorEnabled.settingsKey",
+      "IsJumpStartDebugDataEnabled": "IsJumpStartDebugDataEnabled.userSettingKey",
+      "IsJumpStartMockDataEnabled": "IsJumpstartMockDataEnabled.userSettingKey",
+      "IsPhotoTimeStampingEnabled": "IsPhotoTimeStampingEnabled.userSettingKey",
+      "IsSavePhotoCopyToGalleryEnabled": "IsSavePhotoCopyToGalleryEnabled.userSettingKey",
+      "IsTotalLossMockServiceEnabled": "IsTotalLossMockServiceEnabled.userSettingKey",
+      "SelectedRepairFacilityID": "SelectedRepairFacilityID.settingKey",
+      "SelectedRepairFacilityStateCode": "SelectedRepairFacilityStateCode.settingKey",
+      "UnreadBeamerPostsCount": "UnreadBeamerPostsCount.settingsKey",
+      "UseLocalRepairMethodsScript": "UseLocalRepairMethodsScript.userSettingKey",
+      "UseMockContractorPayStatements": "UseMockContractorPayStatements.settingsKey",
+      "UseMockTimeCardData": "UseMockTimeCardData.userSettingKey",
+      "WorkfileTabBarAnimationCount": "WorkfileTabBarAnimationCount",
+      "times360PhotoCaptureIntroShown": "times360PhotoCaptureIntroShown.userSettingKey",
+      "timesDamageCameraOverlayShown": "timesDamageCameraOverlayShown.userSettingKey"
+    },
+    "SharedStateKeys": {
+      "FastIdIntroIsFirstTimeStateKey": "FastIdIntroIsFirstTime",
+      "LastCrashReportStateKey": "lastCrashReportState"
+    },
+    "Strings": {
+      "GENERAL_NETWORK_ERROR_MESSAGE": "Cannot connect to the Internet",
+      "UNKNOWN_STRING": "Unknown",
+      "VIN_DECODE_ERROR_TITLE": "Unable to Decode VIN",
+      "VIN_SAVE_ERROR_TITLE": "Unable to Save VIN"
+    }
+  }
+}

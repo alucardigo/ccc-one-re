@@ -1,0 +1,363 @@
+{
+  "cccRegistrationKey": "e70f681d-4f0d-4b6e-96f8-405f273f051b",
+  "providerCode": "AHMC",
+  "providerRegistrationKey": "1184AA-BFEBFB-00330-52372-488",
+  "providerTransactionReference": "1593095458000-48",
+  "cccTransactionReference": null,
+  "scanStartDateTime": "2020-06-25T09:30:59-05:00",
+  "scanCompleteDateTime": "2020-06-25T09:34:38-05:00",
+  "cccScanReceiptDateTime": "2020-06-25T09:34:40-05:00",
+  "vin": "1GCGSDEN6H1333023",
+  "vehicleMake":"Honda",
+  "vehicleModel":"Pilot EX-L 4WD",
+  "vehicleYear":"2013",
+  "cccOneRef":"A5YW",
+  "airbagsDeployed": true,
+  "odometer": null,
+  "odometerUnit": null,
+  "phase": 0,
+  "scanType": 0,
+  "requestedBy": "Johhny Appleseed",
+  "requestorComments": "This scan was very buggy, please rescan later when the ODBII reader is re-furbished or a new one is given to the shop.",
+  "deviceID": "1",
+  "deviceName": "SwiftPro",
+  "deviceVersion": "123.4567.89",
+  "deviceFirmware": "123456.000",
+  "scanTechnicianNotes": "The following notes are here to guide you thru troubleshooting the various issues which arise when the code has been displayd in the dashboard.  Although it is recommeneded to follow strictly, you should be able to research this in depth to determine best course of action",
+  "scanTechnicianRecommendations": null,
+  "snapshotData": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
+  "modules": [
+    {
+      "moduleName": "PGM-FI",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "85/1",
+          "description": "VSA System Malfunction VSA System Malfunction VSA System Malfunction VSA System Malfunction VSA System MalfunctionVSA System Malfunction VSA System Malfunction VSA System Malfunction  VSA System Malfunction VSA System Malfunction VSA System Malfunction VSA System Malfunction VSA System Malfunction EOF",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "86/2",
+          "description": "VSA over max temperature",
+          "type": 4,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "SH-AWD",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "ABS/VSA",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "61/11",
+          "description": "MODULATOR-CONTROL UNIT POWER SOURCE CIRCUIT (IG) LOW VOLTAGE",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ],
+      "datalist": [
+        {
+          "name": "Driver Seat Position",
+          "value": "Far Position"
+        },
+        {
+          "name": "Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Side Airbag, Right Side Curtain Airbag, and/or Right Front/Rear Seat Belt Tensioner",
+          "value": "Not Deployed"
+        }
+      ],
+      "specialFunctions": [
+        {
+          "scriptNumber": "728",
+          "functionName": "Steering Rack End Stop Position Learning"
+        },
+        {
+          "scriptNumber": "727",
+          "functionName": "Steering Angle Neutral Position Learning"
+        }
+      ]
+    },
+    {
+      "moduleName": "EPS",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "815/1",
+          "description": "VSA System Malfunction",
+          "type": 5,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "816/2",
+          "description": "VSA over max temperature",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "Guages",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "FI-",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "B0001-13",
+          "description": "Open or increased resistance in the drivers airbag first inflator",
+          "type": 4,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "B0002-13",
+          "description": "Open or increased resistance in the drivers airbag second inflator",
+          "type": 4,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "EAT",
+      "scanCompleted": true,
+      "dtc": null,
+      "datalist": [
+        {
+          "name": "Driver Seat Position",
+          "value": "Far Position"
+        },
+        {
+          "name": "Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Side Airbag, Right Side Curtain Airbag, and/or Right Front/Rear Seat Belt Tensioner",
+          "value": "Not Deployed"
+        }
+      ]
+    },
+    {
+      "moduleName": "CVT",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "IMA00",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "U0122-00",
+          "description": "Lost Communication With The VSA Modulator-Control Unit",
+          "type": 4,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "IMMOBI",
+      "scanCompleted": true,
+      "dtc": null,
+      "datalist": [
+        {
+          "name": "Driver Seat Position",
+          "value": "Far Position"
+        },
+        {
+          "name": "Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Side Airbag, Right Side Curtain Airbag, and/or Right Front/Rear Seat Belt Tensioner",
+          "value": "Not Deployed"
+        }
+      ],
+      "specialFunctions": [
+        {
+          "scriptNumber": "728",
+          "functionName": "Steering Rack End Stop Position Learning"
+        },
+        {
+          "scriptNumber": "727",
+          "functionName": "Steering Angle Neutral Position Learning"
+        }
+      ]
+    },
+    {
+      "moduleName": "Auto Light ECU",
+      "scanCompleted": true,
+      "dtc": null
+    },
+    {
+      "moduleName": "Blind Spot Information",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "61/11",
+          "description": "MODULATOR-CONTROL UNIT POWER SOURCE CIRCUIT (IG) LOW VOLTAGE",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "61/12",
+          "description": "Battery low",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ],
+      "datalist": [
+        {
+          "name": "Driver Seat Position",
+          "value": "Far Position"
+        },
+        {
+          "name": "Left Front Airbag, Left Front/Rear Seat Belt Tensioner and/or Left Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Front Airbag, Right Front/Rear Seat Belt Tensioner and/or Right Knee Airbag",
+          "value": "Not Deployed"
+        },
+        {
+          "name": "Right Side Airbag, Right Side Curtain Airbag, and/or Right Front/Rear Seat Belt Tensioner",
+          "value": "Not Deployed"
+        }
+      ]
+    },
+    {
+      "moduleName": "Smart Entry ECU",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "61/11",
+          "description": "Smart Entry malfunction",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "61/13",
+          "description": "Smart Entry lost connection",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ]
+    },
+    {
+      "moduleName": "High Beam Support System",
+      "scanCompleted": true,
+      "dtc": null,
+      "specialFunctions": [
+        {
+          "scriptNumber": "728",
+          "functionName": "Steering Rack End Stop Position Learning"
+        },
+        {
+          "scriptNumber": "727",
+          "functionName": "Steering Angle Neutral Position Learning"
+        }
+      ]
+    },
+    {
+      "moduleName": "BSI_R",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "61/1",
+          "description": "CONTROL UNIT LOW VOLTAGE",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        },
+        {
+          "code": "61/13",
+          "description": "Smart Entry lost connection",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }
+      ],
+      "specialFunctions": [
+        {
+          "scriptNumber": "728",
+          "functionName": "Steering Rack End Stop Position Learning"
+        },
+        {
+          "scriptNumber": "727",
+          "functionName": "Steering Angle Neutral Position Learning"
+        }
+      ]
+    },
+    {
+      "moduleName": "SRS",
+      "scanCompleted": true,
+      "dtc": [
+        {
+          "code": "SR-71",
+          "description": "Auto-Reflective Referential Malfunction Simulation within chassis-core Right Now Title; spanning potentially three lines",
+          "type": null,
+          "providerAnnotation": null,
+          "stampValue": null,
+          "stampUnitOfMeasure": null
+        }],
+      "datalist": [
+          {
+            "name": "Auto-Reflective Referential Malfunction Simulation within chassis-core Right Now Title; spanning potentially three lines",
+            "value": "Disabled for those potentially 3 lines"
+          }
+        ],
+      "specialFunctions": [
+        {
+          "scriptNumber": "SR-72",
+          "functionName": "Auto-Reflective Referential Malfunction Simulation within chassis-core Right Now Title; spanning potentially three lines"
+        }
+      ]
+    }
+  ]
+}

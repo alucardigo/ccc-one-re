@@ -1,0 +1,332 @@
+{
+  "cccRegistrationKey": "716578b2-fa2b-4076-b734-b92b7dc49b1c",
+  "providerCode": "DTEC",
+  "providerRegistrationKey": "34738",
+  "providerTransactionReference": "DeviceDriveCrashReport.140784",
+  "cccTransactionReference": null,
+  "requestDetails": {
+    "scanPhase": 0,
+    "scanType": 0,
+    "requestedBy": "SK055 - Katy",
+    "requestorComments": null
+  },
+  "deviceDetails": {
+    "deviceId": "DRIVE34738",
+    "deviceName": "DriveCRASH",
+    "deviceVersion": null,
+    "deviceFirmware": null
+  },
+  "scanTechnicianDetails": {
+    "name": "DriveQUICK",
+    "contactNumber": "(281) 675-8000",
+    "licenseNumber": null
+  },
+  "scanResults": {
+    "scanStartDateTime": "2020-06-25T19:48:04.788-05:00",
+    "scanCompleteDateTime": "2020-06-25T19:48:04.788-05:00",
+    "cccScanReceiptDateTime": "2020-06-25T19:48:07.812-05:00",
+    "vin": "1GCGSDEN6H1333023",
+    "airbagsDeployed": false,
+    "odometer": 28600,
+    "odometerUnit": 0,
+    "scanTechnicianNotes": null,
+    "scanTechnicianRecommendations": null,
+    "snapshotData": null,
+    "modules": [
+      {
+        "moduleName": "Air Conditioning (AIRCON)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Assist Emergency Braking System (AEB)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Automatic Transmission UDS (A6MF2-2)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "BCM LFA / JFA",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Blind Spot Detection Left (BSD)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Blind Spot Detection Right (BSD)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Cluster Module (CLU)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Electric Power Steering",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Electronic Parking Brake ",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Electronic Stablity Program  (ESC / ESP)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Enhanced Powertrain UDS - T-GDI Theta II 1.6 / 2.XL",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Generic Powertrain",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Multi Function Camera (FR_CMR / MFC)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Parking Guidance System (PGS)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Smart Cruise Control (SCC)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Smart Junction Box (SJB)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Smart Key Unit (SMK)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "SRS-Airbag",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "TPMS FS",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Weight Control System (PODS F)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      },
+      {
+        "moduleName": "Wireless Power Charger (WPC)",
+        "scanCompleted": true,
+        "dtc": [
+          {
+            "code": "- - -",
+            "description": "No diagnostic codes retrieved",
+            "type": 2,
+            "providerAnnotation": null,
+            "stampValue": null,
+            "stampUnitOfMeasure": null
+          }
+        ]
+      }
+    ]
+  }
+}

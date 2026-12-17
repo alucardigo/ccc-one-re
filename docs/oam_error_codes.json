@@ -1,0 +1,9 @@
+[
+    {"code" : "OAM_ERR 101", "description": "Invalid user name or password.  \nPlease use CCC ONE desktop to reset your password."},
+    {"code" : "OAM_ERR 103", "description": "Invalid user name or password.  \nPlease use CCC ONE desktop to reset your password."},
+    {"code" : "OAM_ERR 111", "description": "Password has expired (111)."},
+    {"code" : "OAM_ERR 112", "description": "Password has been reset (112)."},
+    {"code" : "OAM_ERR 113", "description": "Account locked out (113)."},
+    {"code" : "OAM_ERR 114", "description": "Login not configured to use this app (115)."},
+    {"code" : "OAM_ERR 200", "description": "Login not configured to use this app (200)."}
+]

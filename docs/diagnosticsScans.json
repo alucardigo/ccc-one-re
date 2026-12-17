@@ -1,0 +1,52 @@
+{
+    "searchResults": [
+      {
+        "id": 1,
+        "createdDateTime": "2020-07-16T19:03:36.363Z",
+        "relatedWorkfileId": 0,
+        "hatNumber": "",
+        "ownerLastName": "Turpin",
+        "repairOrderNumber": "123456789",
+        "scanType": 0,
+        "scanPhase": 0,
+        "serviceWriterWorkerId": "0",
+        "serviceWriterDisplayName": "John Doe",
+        "vehicleVin": "1GCGSDEN6H1333023",
+        "vehicleYear": 2017,
+        "vehicleMake": "CHEV",
+        "vehicleModel": "Colorado Z71 Crew Cab"
+      },
+      {
+        "id": 2,
+        "createdDateTime": "2020-07-16T19:03:36.363Z",
+        "relatedWorkfileId": 0,
+        "hatNumber": "",
+        "ownerLastName": "Martinez",
+        "repairOrderNumber": "987654321",
+        "scanType": 1,
+        "scanPhase": 0,
+        "serviceWriterWorkerId": "0",
+        "serviceWriterDisplayName": "John Doe",
+        "vehicleVin": "",
+        "vehicleYear": 2007,
+        "vehicleMake": "OEM",
+        "vehicleModel": "Accord"
+      },
+      {
+        "id": 3,
+        "createdDateTime": "2020-07-16T19:03:36.363Z",
+        "relatedWorkfileId": 0,
+        "hatNumber": "",
+        "ownerLastName": "Johaneson",
+        "repairOrderNumber": "678912345",
+        "scanType": 1,
+        "scanPhase": 1,
+        "serviceWriterWorkerId": "0",
+        "serviceWriterDisplayName": "Jim West",
+        "vehicleVin": "",
+        "vehicleYear": 2077,
+        "vehicleMake": "Dodge",
+        "vehicleModel": "Ram"
+      }
+    ]
+}

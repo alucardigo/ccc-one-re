@@ -1,0 +1,21 @@
+[
+    {"code" : "IDM-001", "description": "User Not Found in Database"},
+    {"code" : "IDM-002", "description": "Enrichment Service returned an exception"},
+    {"code" : "IDM-003", "description": "Max User Limit Reached"},
+    {"code" : "IDM-004", "description": "Security role requires access to CCC ONE Mobile."},
+    {"code" : "IDM-005", "description": "Invalid Password Length"},
+    {"code" : "IDM-006", "description": "Attempt to administer users for a different company rejected"},
+    {"code" : "IDM-007", "description": "Invitation Key and Code combination is not valid"},
+    {"code" : "IDM-008", "description": "Invitation key has expired"},
+    {"code" : "IDM-009", "description": "User already exists; cannot create (username is a portal user in same company)"},
+    {"code" : "IDM-010", "description": "Password must be:\n- 7 to 20 characters long\n- Include a lower case letter\n- Include an upper case letter\n- Include a number"},
+    {"code" : "IDM-011", "description": "The new password should be different than the previous passwords"},
+    {"code" : "IDM-012", "description": "The old password entered does not match"},
+    {"code" : "IDM-013", "description": "User is unavailable; cannot create (username in use by another company)"},
+    {"code" : "IDM-014", "description": "dl_cust_id or xref id does not have a proper mapping"},
+    {"code" : "IDM-015", "description": "The user has been deactivated"},
+    {"code" : "IDM-016", "description": "Maximum user count for the company is set to zero"},
+    {"code" : "IDM-017", "description": "User's account is marked as inactive on the server"},
+    {"code" : "IDM-018", "description": "Click-On agreement has not been completed by user"},
+    {"code" : "IDM-099", "description": "Fatal System Error"}
+]

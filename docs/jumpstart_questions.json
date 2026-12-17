@@ -1,0 +1,254 @@
+{
+  "questions":[
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"Choose front bumper cover",
+      "relatedUniversalKey":1000,
+      "answers":[
+        {
+          "answerText":"w/o auto park, w/o tow hook",
+          "key":"8475202c-2b39-4d30-a199-f3ffc79a822a"
+        },
+        {
+          "answerText":"w/o auto park, w/tow hook",
+          "key":"6953c984-6c28-40f2-9182-d7fd505294cf"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"Choose upper grille",
+      "relatedUniversalKey":1002,
+      "answers":[
+        {
+          "answerText":"Composite",
+          "key":"7a6e21af-a1f3-47e4-b7b8-e2bda5dccedd"
+        },
+        {
+          "answerText":"Plastic",
+          "key":"c099df9b-f78c-4300-9c1e-3950eefd2127"
+        },
+        {
+          "answerText":"Aluminum w/emblem w/aux fan vent housing",
+          "key":"c066b39b-f78c-4300-101e-3950eefd2128"
+        },
+        {
+          "answerText":"Aluminume w/o emblem w/0 aux fan vent housing",
+          "key":"c066b39b-e69d-4300-9c1e-3950eefd2130"
+        }
+      ],
+      "graphicReferences":[
+        {
+          "referenceId":"1a",
+          "callouts":[
+            1
+          ]
+        },
+        {
+          "referenceId":"1b",
+          "callouts":[
+            2
+          ]
+        },
+        {
+          "referenceId":"1c",
+          "callouts":[
+            3
+          ]
+        },
+        {
+          "referenceId":"1d",
+          "callouts":[
+            4
+          ]
+        },
+        {
+          "referenceId":"1e",
+          "callouts":[
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"Choose upper grille",
+      "dependencyKey":"7a6e21af-a1f3-47e4-b7b8-e2bda5dccedd",
+      "relatedUniversalKey":1002,
+      "answers":[
+        {
+          "answerText":"chrome",
+          "key":"7a6e18af-a1c6-47e4-b7b8-e2bda5dccedd"
+        },
+        {
+          "answerText":"storm metalilc",
+          "key":"c066b39b-f78c-4300-9c1e-3950eefd2127"
+        },
+        {
+          "answerText":"jet black",
+          "key":"c066b39b-f78c-4300-9c1e-3950eefd2128"
+        },
+        {
+          "answerText":"silver",
+          "key":"c066b39b-f78c-4300-9c1e-3950eefd2130"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"LT Choose Headlamp assy",
+      "relatedUniversalKey":1002,
+      "relatedLocationId":"L",
+      "answers":[
+        {
+          "answerText":"w/o signiture lamps",
+          "key":"ae5ea55a-47c9-4f48-bb0d-1adca6a63e20"
+        },
+        {
+          "answerText":"w/signiture lamps",
+          "key":"5b09f364-c0d9-4073-ba5b-d89e5d6c663d"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":" LT Choose Headlamp assy",
+      "relatedUniversalKey":1002,
+      "dependencyKey":"5b09f364-c0d9-4073-ba5b-d89e5d6c663d",
+      "relatedLocationId":"L",
+      "answers":[
+        {
+          "answerText":"w/Led signal w/o Horizontal Sequential strip unit",
+          "key":"ae5ea55a-47c9-4f48-bb0d-1adca6a63e20"
+        },
+        {
+          "answerText":"w/Led signal w/Horizontal Sequential strip unit",
+          "key":"a5ea55c-47c9-4f48-bb0d-1adca6a63e20"
+        },
+        {
+          "answerText":"w/0 Led Signal",
+          "key":"5b09f364-c1f9-4073-ba5b-d89e5d6c663d"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"RT Choose Headlamp assy",
+      "relatedUniversalKey":1002,
+      "relatedLocationId":"R",
+      "answers":[
+        {
+          "answerText":"w/o signiture lamps",
+          "key":"ae5ea55a-47c9-4f48-bb0d-1adca6a63e27"
+        },
+        {
+          "answerText":"w/signiture lamps",
+          "key":"5b09f364-c0d9-4073-ba5b-d89e5d6c663f"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"RT Choose Headlamp assy",
+      "relatedUniversalKey":1002,
+      "dependencyKey":"5b09f364-c0d9-4073-ba5b-d89e5d6c663f",
+      "relatedLocationId":"R",
+      "answers":[
+        {
+          "answerText":"w/ Led signal",
+          "key":"ae5ea55a-47c9-4f48-bb0d-1adca6a63e21"
+        },
+        {
+          "answerText":"w/0 Led Signal",
+          "key":"5b09f364-c0d9-4073-ba5b-d89e5d6c773d"
+        }
+      ]
+    },
+    {
+      "type":"PartDescription",
+      "category":"Part",
+      "questionText":"RT Choose Headlamp assy",
+      "relatedUniversalKey":1002,
+      "dependencyKey":"ae5ea55a-47c9-4f48-bb0d-1adca6a63e21",
+      "relatedLocationId":"R",
+      "answers":[
+        {
+          "answerText":"Blinker",
+          "key":"ae5ea55a-57c9-7f48-bb0d-1adca6a63e24"
+        },
+        {
+          "answerText":"Horizontal Sequential strip",
+          "key":"5c09f364-c0d9-4083-ba5b-d89e5c6c773d"
+        },
+        {
+          "answerText":"Vertical Sequential strip",
+          "key":"5c18D364-c0d9-4083-ba5b-d89e5c6c563B"
+        }
+      ]
+    }
+  ],
+  "graphics":[
+    {
+      "id":"1a",
+      "artId":"",
+      "groupId":0,
+      "groupOrder":0,
+      "groupDescription":"Front bumper",
+      "subGroupId":0,
+      "subGroupOrder":0,
+      "subGroupDescription":"Front bumper w/o headlight assy",
+      "artImageUrl":"https://test.svg"
+    },
+    {
+      "id":"1b",
+      "artId":"",
+      "groupId":0,
+      "groupOrder":0,
+      "groupDescription":"Front bumper",
+      "subGroupId":1,
+      "subGroupOrder":1,
+      "subGroupDescription":"Front bumper bolt",
+      "artImageUrl":"https://test.svg"
+    },
+    {
+      "id":"1c",
+      "artId":"",
+      "groupId":0,
+      "groupOrder":0,
+      "groupDescription":"Front bumper",
+      "subGroupId":2,
+      "subGroupOrder":2,
+      "subGroupDescription":"Front bumper w/ headlight assy bracket",
+      "artImageUrl":"https://test.svg"
+    },
+    {
+      "id":"1d",
+      "artId":"",
+      "groupId":1,
+      "groupOrder":1,
+      "groupDescription":"Headlamp assy",
+      "subGroupId":3,
+      "subGroupOrder":0,
+      "subGroupDescription":"Headlamp assy bolt",
+      "artImageUrl":"https://test.svg"
+    },
+    {
+      "id":"1e",
+      "artId":"",
+      "groupId":1,
+      "groupOrder":1,
+      "groupDescription":"Headlamp assy",
+      "subGroupId":4,
+      "subGroupOrder":1,
+      "subGroupDescription":"Headlamp assy lamp",
+      "artImageUrl":"https://test.svg"
+    }
+  ]
+}

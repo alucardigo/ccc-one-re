@@ -1,0 +1,570 @@
+{
+  "items": [
+    {
+      "type": "SCANDATA",
+      "description": "",
+      "data": {
+        "scanRequestId": "173707",
+        "providerId": "20000001",
+        "providerName": "Toyota-Provider",
+        "shopId": 5131,
+        "serialNo": "L1HF71-BFEBFB-00329-10180-1386",
+        "device": "L1HF71-BFEBFB-00329-10180-1386",
+        "scanType": "Clear",
+        "providerScanType": "OE",
+        "sessionId": "a057d25e-7b1d-4f51-b45f-cba918385f5f",
+        "status": "SUBMITTED",
+        "createdUserId": "4053",
+        "createdDateTime": "Mar1,20220.368206018518519PM",
+        "lastModifiedDateTime": "Mar1,20220.368206018518519PM",
+        "enableQueueMessage": true,
+        "wsid": "a057d25e-7b1d-4f51-b45f-cba918385f5f",
+        "clientType": "MOBILE"
+      },
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Vehicle Interface Connected starting procedure-",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Turn the vehicle to the ON mode, but do not start the engine or turn to the READY TO DRIVE mode.",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "System voltage must be between 10.5V and 15.5V.",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "The vehicle must be stopped with the transmission in neutral (M/T) or P or N (A/T,CVT) position /mode.",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Set the front wheels in the straight ahead position.",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Ensure the rear end objects on the passenger seat.",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Turn the vehicle to the ON mode, but do not start the engine or turn to the READY TO DRIVE mode.\nSystem voltage must be between 10.5V and 15.5V .\nThe vehicle must best opped with the transmission in neutral (M/T) or P or N (A/T,CVT) position / mode .\nSet the front wheels in the straight ahead position .\nEnsure the rear no objects on the passenger seat.",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [
+        "OK",
+        "CANCEL"
+      ],
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "VIN: 5FPYK3F80HB000001",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Retrieved Make/Model/Year TOYOTA TACOMA 2017",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Full clear started at:  UTC4462120:50:42.432432",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn OFF the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn ON the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Successfully turned on",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear started at: UTC4462120:50:48.350965",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SH-AWD",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on TPMS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on ABS/VSA",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SRS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on Gauges",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Retrying to clear...[u'25',u'26',u'28',u'53',u'60']",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear finished at: UTC4462120:51:12.611993",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 92Hm/2 clear started at: UTC4462120:51:12.612156",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 92Hm/2 scan started at: UTC4462120:51:12.612313",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 92Hm/2 modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 92Hm/2 clear finished at: UTC4462120:51:13.919608",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line95Hmclearstartedat:UTC4462120:51:13.919787",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 95Hm modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line 95Hm clear finished at: UTC4462120:51:14.523243",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-LineH/99clearstartedat:UTC4462120:51:14.523425",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line H/99 modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line H/99 clear finished at: UTC4462120:51:14.523735",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line H/99B clear started at: UTC4462120:51:14.523883",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Keyless Access Control Unit",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Power Control Unit",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "K-Line H/99B clear finished at: UTC4462120:51:19.026190",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "KWP2000 clear started at: 4462120:51:19.327983",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "MICU has 10 submodules",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Multiplex Integrated Control Unit",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Parking Sensor Module",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Auto Light ECU",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Blind Spot Information",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Error while getting submodules DTC",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: SmartEntryECU",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared:HighbeamSupportSystem",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: AirConditioningModule",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: BSI_R",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared: Memory Seat Control Module",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Cleared:PowerWindowModule",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "BCM has no submodules",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "MICU(17) has no submodules",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "KWP2000 clear finished at: UTC4462120:51:26.364104",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "ABS/VSA Serial clear started at: UTC4462120:51:26.766163",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "ABS/VSA Serial clear finished at: UTC4462120:51:26.766530",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn OFF the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn ON the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Successfully turned on",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear started at: UTC4462120:51:36.102816",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SH-AWD",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on TPMS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on ABS/VSA",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SRS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on Gauges",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Retrying to clear...[u'25',u'26',u'28',u'53',u'60']",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear finished at: UTC4462120:51:49.222169",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn OFF the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn ON the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Successfully turned on",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear started at: UTC4462120:52:19.027561",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SH-AWD",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on TPMS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on ABS/VSA",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on SRS",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Remaining DTCs on Gauges",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Retrying to clear...[u'25',u'26',u'28',u'53',u'60']",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN modules had no modules to clear",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "HS_CAN clear finished at: UTC4462120:52:32.235446",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn OFF the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "PROMPT",
+      "description": "Please turn ON the ignition",
+      "method": "webprompt",
+      "contentType": "NOSELECT",
+      "actions": [],
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Successfully turned on",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Vehicle has remaining DTCs",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Some vehicles may require multiple clear at temp ts to clear all DTCs.  This is a vehicle side ECU issue and not an issue with the scanning device",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Full clear finished at: UTC4462120:52:43.277849",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "MESSAGE",
+      "description": "Clear Ends",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "PROGRESS_UPDATE",
+      "percentageCompleted": 100,
+      "description": "Clear Complete",
+      "method": "progress",
+      "error": false
+    },
+    {
+      "type": "SCAN_RESULT",
+      "description": "Scan Result Received",
+      "error": false
+    }
+  ]
+}
