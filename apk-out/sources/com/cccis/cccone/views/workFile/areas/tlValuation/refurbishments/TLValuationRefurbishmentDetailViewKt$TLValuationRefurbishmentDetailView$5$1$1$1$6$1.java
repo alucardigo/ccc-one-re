@@ -1,0 +1,27 @@
+package com.cccis.cccone.views.workFile.areas.tlValuation.refurbishments;
+
+import com.cccis.cccone.rfmobilex.tlvaluation.viewModel.refurbishments.detail.TLValuationRefurbishmentDetailViewModel;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+
+/* JADX INFO: compiled from: TLValuationRefurbishmentDetailView.kt */
+/* JADX INFO: loaded from: classes7.dex */
+@Metadata(k = 3, mv = {2, 3, 0}, xi = 48)
+final /* synthetic */ class TLValuationRefurbishmentDetailViewKt$TLValuationRefurbishmentDetailView$5$1$1$1$6$1 extends FunctionReferenceImpl implements Function1<Integer, Unit> {
+    TLValuationRefurbishmentDetailViewKt$TLValuationRefurbishmentDetailView$5$1$1$1$6$1(Object obj) {
+        super(1, obj, TLValuationRefurbishmentDetailViewModel.class, "onMileageChanged", "onMileageChanged(Ljava/lang/Integer;)V", 0);
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(Integer num) {
+        invoke2(num);
+        return Unit.INSTANCE;
+    }
+
+    /* JADX INFO: renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final void invoke2(Integer num) {
+        ((TLValuationRefurbishmentDetailViewModel) this.receiver).onMileageChanged(num);
+    }
+}

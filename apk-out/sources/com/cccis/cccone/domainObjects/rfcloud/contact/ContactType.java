@@ -1,0 +1,155 @@
+package com.cccis.cccone.domainObjects.rfcloud.contact;
+
+import com.cccis.cccone.xrfmobile.core.p001enum.RawRepresentable;
+import java.util.Iterator;
+import kotlin.Metadata;
+import kotlin.NoWhenBranchMatchedException;
+import kotlin.enums.EnumEntries;
+import kotlin.enums.EnumEntriesKt;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlinx.serialization.KSerializer;
+import kotlinx.serialization.Serializable;
+
+/* JADX INFO: compiled from: ContactType.kt */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\b\n\u0002\u0010\u0010\n\u0002\b\u0010\n\u0002\u0010\u000e\n\u0002\b\u0002\b\u0087\u0081\u0002\u0018\u0000 \u00152\b\u0012\u0004\u0012\u00020\u00020\u00012\b\u0012\u0004\u0012\u00020\u00000\u0003:\u0001\u0015B\u0011\b\u0002\u0012\u0006\u0010\u0004\u001a\u00020\u0002¢\u0006\u0004\b\u0005\u0010\u0006J\n\u0010\u0013\u001a\u00020\u0014H\u0096\u0080\u0004R\u0014\u0010\u0004\u001a\u00020\u0002X\u0096\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0007\u0010\bj\u0002\b\tj\u0002\b\nj\u0002\b\u000bj\u0002\b\fj\u0002\b\rj\u0002\b\u000ej\u0002\b\u000fj\u0002\b\u0010j\u0002\b\u0011j\u0002\b\u0012¨\u0006\u0016"}, d2 = {"Lcom/cccis/cccone/domainObjects/rfcloud/contact/ContactType;", "Lcom/cccis/cccone/xrfmobile/core/enum/RawRepresentable;", "", "", "rawValue", "<init>", "(Ljava/lang/String;II)V", "getRawValue", "()Ljava/lang/Integer;", "VehicleOwner", "Supplier", "Adjuster", "Attorney", "Insured", "LienHolder", "Police", "Other", "VehicleDriver", "Witness", "toString", "", "Companion", "domainObjects"}, k = 1, mv = {2, 3, 0}, xi = 48)
+@Serializable(with = ContactTypeSerializer.class)
+public enum ContactType implements RawRepresentable<Integer> {
+    VehicleOwner(1),
+    Supplier(2),
+    Adjuster(3),
+    Attorney(4),
+    Insured(5),
+    LienHolder(6),
+    Police(7),
+    Other(8),
+    VehicleDriver(9),
+    Witness(10);
+
+    private final int rawValue;
+    private static final /* synthetic */ EnumEntries $ENTRIES = EnumEntriesKt.enumEntries(values());
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = new Companion(null);
+
+    /* JADX INFO: compiled from: ContactType.kt */
+    @Metadata(k = 3, mv = {2, 3, 0}, xi = 48)
+    public static final /* synthetic */ class WhenMappings {
+        public static final /* synthetic */ int[] $EnumSwitchMapping$0;
+
+        static {
+            int[] iArr = new int[ContactType.values().length];
+            try {
+                iArr[ContactType.VehicleOwner.ordinal()] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                iArr[ContactType.Supplier.ordinal()] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                iArr[ContactType.Adjuster.ordinal()] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            try {
+                iArr[ContactType.Attorney.ordinal()] = 4;
+            } catch (NoSuchFieldError unused4) {
+            }
+            try {
+                iArr[ContactType.Insured.ordinal()] = 5;
+            } catch (NoSuchFieldError unused5) {
+            }
+            try {
+                iArr[ContactType.LienHolder.ordinal()] = 6;
+            } catch (NoSuchFieldError unused6) {
+            }
+            try {
+                iArr[ContactType.Police.ordinal()] = 7;
+            } catch (NoSuchFieldError unused7) {
+            }
+            try {
+                iArr[ContactType.Other.ordinal()] = 8;
+            } catch (NoSuchFieldError unused8) {
+            }
+            try {
+                iArr[ContactType.VehicleDriver.ordinal()] = 9;
+            } catch (NoSuchFieldError unused9) {
+            }
+            try {
+                iArr[ContactType.Witness.ordinal()] = 10;
+            } catch (NoSuchFieldError unused10) {
+            }
+            $EnumSwitchMapping$0 = iArr;
+        }
+    }
+
+    public static EnumEntries<ContactType> getEntries() {
+        return $ENTRIES;
+    }
+
+    ContactType(int i) {
+        this.rawValue = i;
+    }
+
+    /* JADX WARN: Can't rename method to resolve collision */
+    @Override // com.cccis.cccone.xrfmobile.core.p001enum.RawRepresentable
+    public Integer getRawValue() {
+        return Integer.valueOf(this.rawValue);
+    }
+
+    @Override // java.lang.Enum
+    public String toString() {
+        switch (WhenMappings.$EnumSwitchMapping$0[ordinal()]) {
+            case 1:
+                return "Owner";
+            case 2:
+                return "Supplier";
+            case 3:
+                return "Adjuster";
+            case 4:
+                return "Attorney";
+            case 5:
+                return "Insured";
+            case 6:
+                return "Lienholder";
+            case 7:
+                return "Police";
+            case 8:
+                return "Other";
+            case 9:
+                return "Driver";
+            case 10:
+                return "Witness";
+            default:
+                throw new NoWhenBranchMatchedException();
+        }
+    }
+
+    /* JADX INFO: compiled from: ContactType.kt */
+    @Metadata(d1 = {"\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0000\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0010\u0010\u0004\u001a\u0004\u0018\u00010\u00052\u0006\u0010\u0006\u001a\u00020\u0007J\f\u0010\b\u001a\b\u0012\u0004\u0012\u00020\u00050\t¨\u0006\n"}, d2 = {"Lcom/cccis/cccone/domainObjects/rfcloud/contact/ContactType$Companion;", "", "<init>", "()V", "fromRawValue", "Lcom/cccis/cccone/domainObjects/rfcloud/contact/ContactType;", "value", "", "serializer", "Lkotlinx/serialization/KSerializer;", "domainObjects"}, k = 1, mv = {2, 3, 0}, xi = 48)
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private Companion() {
+        }
+
+        public final KSerializer<ContactType> serializer() {
+            return ContactTypeSerializer.INSTANCE;
+        }
+
+        public final ContactType fromRawValue(int value) {
+            ContactType next;
+            Iterator<ContactType> it = ContactType.getEntries().iterator();
+            while (it.hasNext()) {
+                next = it.next();
+                if (next.getRawValue().intValue() == value) {
+                    return next;
+                }
+            }
+            next = null;
+            return next;
+        }
+    }
+}

@@ -1,0 +1,335 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{6AECADC5-8C41-497E-BB40-092D2E24A507}</ProjectGuid>
+    <ProjectTypeGuids>{786C830F-07A1-408B-BD7F-6EE04809D6DB};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <OutputType>Library</OutputType>
+    <LangVersion>14.0</LangVersion>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <AssemblyName>CCC.Touch.Framework</AssemblyName>
+    <TargetFrameworkIdentifier>.NETPortable</TargetFrameworkIdentifier>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Profile7</TargetFrameworkProfile>
+    <WarningLevel>4</WarningLevel>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Platform)' == 'AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Runtime" />
+    <Reference Include="System.Collections" />
+    <Reference Include="System.Reactive.Core">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\System.Reactive.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.RegularExpressions" />
+    <Reference Include="System.IO" />
+    <Reference Include="System.Text.Encoding" />
+    <Reference Include="System.Threading.Tasks" />
+    <Reference Include="System.Diagnostics.Debug" />
+    <Reference Include="System.Collections.Concurrent" />
+    <Reference Include="System.Reflection" />
+    <Reference Include="System.Linq.Expressions" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument" />
+    <Reference Include="System.ObjectModel" />
+    <Reference Include="System.Reactive.Interfaces">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\System.Reactive.Interfaces.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Reactive.Linq">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\System.Reactive.Linq.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.ReaderWriter" />
+    <Reference Include="System.ComponentModel.Annotations" />
+    <Reference Include="System.Runtime.Serialization.Primitives" />
+    <Reference Include="System.Reflection.Primitives" />
+    <Reference Include="System.Reflection.Extensions" />
+    <Reference Include="System.Diagnostics.Tracing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Globalization" />
+    <Reference Include="System.Runtime.Extensions" />
+    <Reference Include="System.Linq" />
+    <Reference Include="System.Threading" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CCC.Touch.Framework.Collections\Comparer.cs" />
+    <Compile Include="CCC.Touch.Framework.Collections\GenericComparer.cs" />
+    <Compile Include="CCC.Touch.Framework.Collections\KeyEqualityComparer.cs" />
+    <Compile Include="CCC.Touch.Framework.Collections\MultipleCopiesCollection.cs" />
+    <Compile Include="CCC.Touch.Framework.Collections\SafeDictionary.cs" />
+    <Compile Include="CCC.Touch.Framework.Collections\SortDirection.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\CustomValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\InRangeValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\MaxLengthValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\MinLengthValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\RegexValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\RequiredValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\StringRangeValidator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidationConverter.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidationException.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidationHelper.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidationKeysAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\Validator.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidatorContext.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel.Validation\ValidatorResult.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\ActivationEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\ActivationProcessedEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\DeactivationEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IActivate.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IClose.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IDeactivate.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IGuardClose.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IInitialize.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\IRefresh.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\PropertyChangingEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.ComponentModel\PropertyChangingEventHandler.cs" />
+    <Compile Include="CCC.Touch.Framework.Compression\CompressionStrategyFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Compression\CompressionType.cs" />
+    <Compile Include="CCC.Touch.Framework.Compression\Compressor.cs" />
+    <Compile Include="CCC.Touch.Framework.Compression\GZipCompressor.cs" />
+    <Compile Include="CCC.Touch.Framework.Compression\ICompressor.cs" />
+    <Compile Include="CCC.Touch.Framework.Data\FixedLengthFieldAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework.Data\FixedLengthTextParser.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics.Tracing.Listeners\DebugOutputEventListener.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics.Tracing\TraceEventId.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics.Tracing\Tracer.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics.Tracing\TracerEventSource.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\CameraExceptionRoutingStrategy.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ConcreteTracer.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ErrorCodes.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ErrorRoutingStrategy.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\Guard.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\IExceptionRoutingStrategy.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ITracer.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\MemoryLeakAsserter.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ProcessorArchitecture.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ProcessorFeature.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ProcessorType.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\ReentrancyTester.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\SystemInfo.cs" />
+    <Compile Include="CCC.Touch.Framework.Diagnostics\SystemInformation.cs" />
+    <Compile Include="CCC.Touch.Framework.Display\TouchOrientation.cs" />
+    <Compile Include="CCC.Touch.Framework.Exceptions\CCCCameraException.cs" />
+    <Compile Include="CCC.Touch.Framework.Exceptions\CCCWebExceptionStatus.cs" />
+    <Compile Include="CCC.Touch.Framework.Exceptions\ExceptionExensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Exceptions\ExceptionFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Exceptions\WebStatusCodes.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\AssemblyExtender.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\BindingFlags.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\ByteArrayExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\CharExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\DateTimeExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\DecimalExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\DecimalFormat.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\EnumExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\EnumUtility.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\EventInfoExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\IEnumerableExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\IListExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\IntExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\MemberInfoExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\MemberTypes.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\MethodInfoExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\NotifyCollectionChangedEventArgsExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\ObservableCollectionExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\PropertyInfoExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\ReactiveCollectionExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\SequenceExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\ShortExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\StreamExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\StringExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\TextConverter.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\TypeCode.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\TypeExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\XContainerExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\XElementExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\XmlReaderAsyncExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\XmlReaderExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Extensions\XmlWriterExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.IO\BufferPool.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\ChainDependency.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\ChainStateBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\ChainStepBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\DependencyChainBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\DependencyChainStepBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\IChain.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\IChainStep.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\ResponsibilityChain.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Chaining\ResponsibilityChainBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Context\ContextBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Context\Parameter.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Eventing\DataEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Eventing\NullableDataEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Eventing\PropertyChangedEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Factory\ConstructionParameters.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Factory\ContainerConstructionParameters.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Factory\IFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Graphs\DirectedAcyclicGraph.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Graphs\GraphNode.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\AutoRegistrationException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\ConstructorResolutionException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\Container.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\CustomObjectLifetimeFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\DelegateFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\IContainer.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\IModule.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\InstanceFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\IObjectLifetimeProvider.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\Module.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\MultiInstanceFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\MultiRegisterOptions.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\NamedParameterOverloads.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\NamedResolutionFailureActions.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\ObjectFactoryBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\RegisterOptions.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\RegistrationException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\RegistrationTypeException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\ResolutionException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\ResolveOptions.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\SingletonFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\TypeRegistration.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\UnregisteredResolutionActions.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\WeakDelegateFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\WeakInstanceFactory.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.IoC\WeakReferenceException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\AsyncMessageBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\AsyncSubscriptionItem.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\CancellableGenericMessage.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\DefaultMessageProxy.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\GenericMessage.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\IAsyncMessage.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\IAsyncMessageProxy.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\IAsyncMessageSubscription.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\ICancellableMessage.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\IMessengerHub.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\MessageSubscriptionToken.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\MessengerHub.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\MessengerSubscriptionException.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\StrongAsyncMessageSubscription.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\SubscriptionItem.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns.Messaging\WeakAsyncMessageSubscription.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns\FuncEqualityComparer.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns\ICloneable.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns\IVisitable.cs" />
+    <Compile Include="CCC.Touch.Framework.Patterns\IVisitor.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\IReactiveProperty.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\ObservableSubscriptionStore.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\ReactiveCollection.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\ReactiveCollectionObservableExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\ReactiveProperty.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\ReactivePropertyMode.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\SingletonErrorMessageChangedEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.Reactive\SingletonPropertyChangedEventArgs.cs" />
+    <Compile Include="CCC.Touch.Framework.Reflection\DelegateReference.cs" />
+    <Compile Include="CCC.Touch.Framework.Reflection\PropertySupport.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\CustomSerializerAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\DateCustomSerializer.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\DateJsonConverter.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\DeprecatedSerializationAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\ICustomSerializer.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\IntroducedSerializationAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\ISerializer.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\ITrackable.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\ITrackableManager.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\IXmlSerializer.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\JsonSerializer.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\RestorableSerializerBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\SerializationVersions.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\SerializedClone.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\SerializerBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\TouchContractResolver.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\TrackableFlag.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\TrackableList.cs" />
+    <Compile Include="CCC.Touch.Framework.Serialization\XmlSerializerBase.cs" />
+    <Compile Include="CCC.Touch.Framework.Text\TemplateStringBuilder.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncAutoResetEvent.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncLock.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncLockExtensions.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncManualResetEvent.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncMonitor.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncProcessQueue.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\AsyncSemaphore.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\ExecutingCallerDetail.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\TaskResult.cs" />
+    <Compile Include="CCC.Touch.Framework.Threading\WaitCallerDetail.cs" />
+    <Compile Include="CCC.Touch.Framework.Utility\EncodedStringWriter.cs" />
+    <Compile Include="CCC.Touch.Framework.Utility\ValueEncoder.cs" />
+    <Compile Include="CCC.Touch.Framework.Xml\XmlConverter.cs" />
+    <Compile Include="CCC.Touch.Framework.Xml\XmlEnumSerializationAttribute.cs" />
+    <Compile Include="CCC.Touch.Framework\CCCAuthorizationException.cs" />
+    <Compile Include="CCC.Touch.Framework\CCCCommunicationException.cs" />
+    <Compile Include="CCC.Touch.Framework\CCCEnumSwitchException.cs" />
+    <Compile Include="CCC.Touch.Framework\CCCException.cs" />
+    <Compile Include="CCC.Touch.Framework\CompositeObject.cs" />
+    <Compile Include="CCC.Touch.Framework\EqualityHelper.cs" />
+    <Compile Include="CCC.Touch.Framework\Flags.cs" />
+    <Compile Include="CCC.Touch.Framework\ICompositeDisposable.cs" />
+    <Compile Include="CCC.Touch.Framework\IDisposing.cs" />
+    <Compile Include="CCC.Touch.Framework\MathHelper.cs" />
+    <Compile Include="CCC.Touch.Framework\SetOnce.cs" />
+    <Compile Include="CCC.Touch.Framework\StringUtility.cs" />
+    <Compile Include="CCC.Touch.Framework\WeakReferencedCompositeObject.cs" />
+    <Compile Include="DictionaryExtensions.cs" />
+    <Compile Include="DisposableExtensions.cs" />
+    <Compile Include="IObservableExtensions.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcActionAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcActionSelectorAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcAreaAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcAreaMasterLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcAreaPartialViewLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcAreaViewLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcControllerAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcDisplayTemplateAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcEditorTemplateAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcMasterAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcMasterLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcModelTypeAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcPartialViewAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcPartialViewLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcSupressViewErrorAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcTemplateAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcViewAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\AspMvcViewLocationFormatAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\BaseTypeRequiredAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\CanBeNullAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\CannotApplyEqualityOperatorAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\ContractAnnotationAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\HtmlAttributeValueAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\HtmlElementAttributesAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\ImplicitUseKindFlags.cs" />
+    <Compile Include="JetBrains.Annotations\ImplicitUseTargetFlags.cs" />
+    <Compile Include="JetBrains.Annotations\InstantHandleAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\InvokerParameterNameAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\LocalizationRequiredAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\MeansImplicitUseAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\NotifyPropertyChangedInvocatorAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\NotNullAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\PathReferenceAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\PublicAPIAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\PureAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\RazorSectionAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\StringFormatMethodAttribute.cs" />
+    <Compile Include="JetBrains.Annotations\UsedImplicitlyAttribute.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="StringBuilderExtensions.cs" />
+    <Compile Include="StringExtensions.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\Portable\$(TargetFrameworkVersion)\Microsoft.Portable.CSharp.targets" />
+</Project>

@@ -1,0 +1,64 @@
+package com.google.android.gms.internal.firebase_ml;
+
+import java.util.List;
+
+/* JADX INFO: compiled from: com.google.firebase:firebase-ml-vision@@24.0.3 */
+/* JADX INFO: loaded from: classes7.dex */
+public final class zzle extends zzhy {
+
+    @zzjg
+    private zzkp boundingBox;
+
+    @zzjg
+    private Float confidence;
+
+    @zzjg
+    private zzln property;
+
+    @zzjg
+    private List<zzlq> words;
+
+    public final zzkp zzil() {
+        return this.boundingBox;
+    }
+
+    public final Float getConfidence() {
+        return this.confidence;
+    }
+
+    public final zzln zzim() {
+        return this.property;
+    }
+
+    public final List<zzlq> getWords() {
+        return this.words;
+    }
+
+    @Override // com.google.android.gms.internal.firebase_ml.zzhy
+    /* JADX INFO: renamed from: zza */
+    public final /* synthetic */ zzhy zzb(String str, Object obj) {
+        return (zzle) zzb(str, obj);
+    }
+
+    @Override // com.google.android.gms.internal.firebase_ml.zzhy
+    /* JADX INFO: renamed from: zzfc */
+    public final /* synthetic */ zzhy clone() {
+        return (zzle) clone();
+    }
+
+    @Override // com.google.android.gms.internal.firebase_ml.zzhy, com.google.android.gms.internal.firebase_ml.zzjf
+    /* JADX INFO: renamed from: zzfd */
+    public final /* synthetic */ zzjf clone() {
+        return (zzle) clone();
+    }
+
+    @Override // com.google.android.gms.internal.firebase_ml.zzhy, com.google.android.gms.internal.firebase_ml.zzjf
+    public final /* synthetic */ zzjf zzb(String str, Object obj) {
+        return (zzle) super.zzb(str, obj);
+    }
+
+    @Override // com.google.android.gms.internal.firebase_ml.zzhy, com.google.android.gms.internal.firebase_ml.zzjf, java.util.AbstractMap
+    public final /* synthetic */ Object clone() throws CloneNotSupportedException {
+        return (zzle) super.clone();
+    }
+}

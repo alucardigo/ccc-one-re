@@ -1,0 +1,33 @@
+package com.cccis.cccone.views.navigationHub.user_profile.userProfilePhoto;
+
+import androidx.constraintlayout.compose.ConstrainScope;
+import androidx.constraintlayout.compose.HorizontalAnchorable;
+import androidx.constraintlayout.compose.VerticalAnchorable;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: MyAccountPhotoView.kt */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(k = 3, mv = {2, 3, 0}, xi = 48)
+final class MyAccountPhotoViewKt$MyAccountPhotoView$1$1$1 implements Function1<ConstrainScope, Unit> {
+    public static final MyAccountPhotoViewKt$MyAccountPhotoView$1$1$1 INSTANCE = new MyAccountPhotoViewKt$MyAccountPhotoView$1$1$1();
+
+    MyAccountPhotoViewKt$MyAccountPhotoView$1$1$1() {
+    }
+
+    @Override // kotlin.jvm.functions.Function1
+    public /* bridge */ /* synthetic */ Unit invoke(ConstrainScope constrainScope) {
+        invoke2(constrainScope);
+        return Unit.INSTANCE;
+    }
+
+    /* JADX INFO: renamed from: invoke, reason: avoid collision after fix types in other method */
+    public final void invoke2(ConstrainScope constrainAs) {
+        Intrinsics.checkNotNullParameter(constrainAs, "$this$constrainAs");
+        HorizontalAnchorable.m9799linkToVpY3zN4$default(constrainAs.getTop(), constrainAs.getParent().getTop(), 0.0f, 0.0f, 6, (Object) null);
+        VerticalAnchorable.m9896linkToVpY3zN4$default(constrainAs.getStart(), constrainAs.getParent().getStart(), 0.0f, 0.0f, 6, null);
+        VerticalAnchorable.m9896linkToVpY3zN4$default(constrainAs.getEnd(), constrainAs.getParent().getEnd(), 0.0f, 0.0f, 6, null);
+    }
+}

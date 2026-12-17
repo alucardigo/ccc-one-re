@@ -1,12 +1,5 @@
-# Decompiled output (large, not needed in repo)
-apk-out/
-touch-out/
-lobby-out/
-touch-uwp-out/
-lobby-uwp-out/
-
-# Original CLI-Anything scaffolding (superseded by ccc_one/)
-cli-anything/
+# Dependencies
+node_modules/
 
 # Python
 __pycache__/

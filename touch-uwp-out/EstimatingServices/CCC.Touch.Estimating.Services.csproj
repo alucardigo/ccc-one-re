@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>CCC.Touch.Estimating.Services</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <TargetFramework>netcore451</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>14.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemGroup />
+  <ItemGroup>
+    <Reference Include="System.Resources.ResourceManager" />
+    <Reference Include="CCC.Touch.Framework">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\CCC.Touch.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="CCC.Touch.DomainObjects">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\CCC.Touch.DomainObjects.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks" />
+    <Reference Include="CCC.Touch.Framework.Windows">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\CCC.Touch.Framework.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="CCC.APD.Estimating">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\CCC.APD.Estimating.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections" />
+    <Reference Include="CCC.Touch.Serialization">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\CCC.Touch.Serialization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XDocument" />
+    <Reference Include="System.IO" />
+    <Reference Include="Windows" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceModel.Primitives" />
+    <Reference Include="System.Linq" />
+    <Reference Include="System.Threading" />
+    <Reference Include="System.Globalization" />
+    <Reference Include="System.Reactive.Core">
+      <HintPath>C:\Program Files\WindowsApps\CCCInformationServicesInc.CCCONETouch_1.2311.12801.0_x64__ahkxna1sdp59e\System.Reactive.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Encoding" />
+    <Reference Include="System.Runtime.WindowsRuntime" />
+  </ItemGroup>
+</Project>

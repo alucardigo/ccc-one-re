@@ -1,0 +1,87 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace CCC.Touch.DomainObjects.Account;
+
+public enum AccountDefinition
+{
+	[Display(Description = "OEM")]
+	PAN = 1,
+	[Display(Description = "OEM, Partial")]
+	PAP = 2,
+	[Display(Description = "LKQ")]
+	PAL = 3,
+	[Display(Description = "Aftermarket")]
+	PAA = 4,
+	[Display(Description = "Re-Manufactured")]
+	PAM = 5,
+	[Display(Description = "Re-Cored")]
+	PAR = 6,
+	[Display(Description = "Re-Chrome")]
+	PAC = 7,
+	[Display(Description = "Existing")]
+	PAE = 8,
+	[Display(Description = "Glass")]
+	PAG = 9,
+	[Display(Description = "Other")]
+	PAO = 10,
+	[Display(Description = "Sublet")]
+	PAS = 11,
+	[Display(Description = "Custom Part")]
+	CustomPart = 12,
+	[Display(Description = "Body")]
+	LAB = 13,
+	[Display(Description = "Diagnostic")]
+	LAD = 14,
+	[Display(Description = "Electrical")]
+	LAE = 15,
+	[Display(Description = "Refinish / Paint")]
+	LAR = 16,
+	[Display(Description = "Structural")]
+	LAS = 17,
+	[Display(Description = "Frame")]
+	LAF = 18,
+	[Display(Description = "Mechanical")]
+	LAM = 19,
+	[Display(Description = "Glass")]
+	LAG = 20,
+	[Display(Description = "User Defined")]
+	LAU = 21,
+	[Display(Description = "User Defined Type 1")]
+	LA1 = 23,
+	[Display(Description = "User Defined Type 2")]
+	LA2 = 24,
+	[Display(Description = "User Defined Type 3")]
+	LA3 = 25,
+	[Display(Description = "User Defined Type 4")]
+	LA4 = 26,
+	[Display(Description = "Custom Labor")]
+	CustomLabor = 28,
+	[Display(Description = "Paint Materials")]
+	MAPA = 29,
+	[Display(Description = "Shop Materials")]
+	MASH = 30,
+	[Display(Description = "Sales Tax Payable")]
+	SalesTax = 38,
+	[Display(Description = "Prepaid Sales Tax")]
+	PrePaidSalesTax = 39,
+	[Display(Description = "Freight")]
+	Freight = 40,
+	[Display(Description = "Restock")]
+	Restock = 41,
+	[Display(Description = "Custom Misc")]
+	CustomMisc = 42,
+	[Display(Description = "Towing")]
+	OTTW = 43,
+	[Display(Description = "Storage")]
+	OTST = 44,
+	[Display(Description = "Hazardous Waste")]
+	MAHW = 45,
+	[Display(Description = "Adjustment - Sales")]
+	AdjSales = 46,
+	[Display(Description = "Adjustment - Taxes")]
+	AdjTaxes = 47,
+	[Display(Description = "Adjustment - Discount (Taxable)")]
+	AdjDiscTaxable = 48,
+	[Display(Description = "Adjustment - Discount (Non-taxable)")]
+	AdjDiscNonTaxable = 49
+}

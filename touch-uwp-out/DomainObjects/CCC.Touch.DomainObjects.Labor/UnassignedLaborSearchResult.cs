@@ -1,0 +1,40 @@
+using System;
+
+namespace CCC.Touch.DomainObjects.Labor;
+
+public sealed class UnassignedLaborSearchResult : ILaborDashboardSearchResult
+{
+	public long RepairOrderID { get; set; }
+
+	public string RepairOrderNumber { get; set; }
+
+	public bool IsLinked { get; set; }
+
+	public WorkfilePriority Priority { get; set; }
+
+	public string CustomerFirstName { get; set; }
+
+	public string CustomerLastName { get; set; }
+
+	public string CustomerCompanyName { get; set; }
+
+	public short? VehicleYear { get; set; }
+
+	public string VehicleMake { get; set; }
+
+	public string VehicleModel { get; set; }
+
+	public DateTime? VehicleIn { get; set; }
+
+	public DateTime? VehicleOut { get; set; }
+
+	public string HatNumber { get; set; }
+
+	public string ServiceWriterDisplayName { get; set; }
+
+	public decimal TotalRepairOrderHours { get; set; }
+
+	public decimal TotalAssignedHours { get; set; }
+
+	public decimal TotalAvailableHours { get; set; }
+}

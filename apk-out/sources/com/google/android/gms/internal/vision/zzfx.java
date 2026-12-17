@@ -1,0 +1,80 @@
+package com.google.android.gms.internal.vision;
+
+/* JADX INFO: compiled from: com.google.android.gms:play-services-vision-common@@19.0.2 */
+/* JADX INFO: loaded from: classes7.dex */
+final /* synthetic */ class zzfx {
+    static final /* synthetic */ int[] zzrx;
+
+    static {
+        int[] iArr = new int[zzka.values().length];
+        zzrx = iArr;
+        try {
+            iArr[zzka.zzabz.ordinal()] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        try {
+            zzrx[zzka.zzacd.ordinal()] = 2;
+        } catch (NoSuchFieldError unused2) {
+        }
+        try {
+            zzrx[zzka.zzabs.ordinal()] = 3;
+        } catch (NoSuchFieldError unused3) {
+        }
+        try {
+            zzrx[zzka.zzacf.ordinal()] = 4;
+        } catch (NoSuchFieldError unused4) {
+        }
+        try {
+            zzrx[zzka.zzaby.ordinal()] = 5;
+        } catch (NoSuchFieldError unused5) {
+        }
+        try {
+            zzrx[zzka.zzabx.ordinal()] = 6;
+        } catch (NoSuchFieldError unused6) {
+        }
+        try {
+            zzrx[zzka.zzabt.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            zzrx[zzka.zzabw.ordinal()] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            zzrx[zzka.zzabu.ordinal()] = 9;
+        } catch (NoSuchFieldError unused9) {
+        }
+        try {
+            zzrx[zzka.zzacc.ordinal()] = 10;
+        } catch (NoSuchFieldError unused10) {
+        }
+        try {
+            zzrx[zzka.zzacg.ordinal()] = 11;
+        } catch (NoSuchFieldError unused11) {
+        }
+        try {
+            zzrx[zzka.zzach.ordinal()] = 12;
+        } catch (NoSuchFieldError unused12) {
+        }
+        try {
+            zzrx[zzka.zzaci.ordinal()] = 13;
+        } catch (NoSuchFieldError unused13) {
+        }
+        try {
+            zzrx[zzka.zzacj.ordinal()] = 14;
+        } catch (NoSuchFieldError unused14) {
+        }
+        try {
+            zzrx[zzka.zzaca.ordinal()] = 15;
+        } catch (NoSuchFieldError unused15) {
+        }
+        try {
+            zzrx[zzka.zzace.ordinal()] = 16;
+        } catch (NoSuchFieldError unused16) {
+        }
+        try {
+            zzrx[zzka.zzabv.ordinal()] = 17;
+        } catch (NoSuchFieldError unused17) {
+        }
+    }
+}

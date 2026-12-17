@@ -1,0 +1,79 @@
+using System.ComponentModel.DataAnnotations;
+
+namespace CCC.Touch.DomainObjects.Workfile;
+
+public enum WorkfileNoteCategoryType
+{
+	[Display(Name = "Incoming Communication")]
+	IncomingCommunication = 1,
+	[Display(Name = "Outgoing Communication")]
+	OutgoingCommunication = 2,
+	[Display(Name = "Status Update")]
+	StatusUpdate = 3,
+	[Display(Name = "Internal Memo")]
+	InternalMemo = 4,
+	[Display(Name = "Insurance Message")]
+	InsuranceMessage = 5,
+	[Display(Name = "Estimate Review")]
+	EstimateReview = 6,
+	[Display(Name = "Customer Message")]
+	CustomerMessage = 7,
+	[Display(Name = "Contact Center")]
+	ContactCenter = 8,
+	[Display(Name = "Web, Customer Message")]
+	WebCustomerMessage = 20,
+	[Display(Name = "Web, Reply")]
+	WebReply = 21,
+	[Display(Name = "Call, Sell Repair")]
+	CallSellRepair = 22,
+	[Display(Name = "Call, Update Status")]
+	CallUpdateStatus = 23,
+	[Display(Name = "Call, Repair Delayed")]
+	CallRepairDelayed = 24,
+	[Display(Name = "Call, Repair Complete")]
+	CallRepairComplete = 25,
+	[Display(Name = "Call, General")]
+	CallGeneral = 26,
+	[Display(Name = "Email, Automatic Status Update")]
+	EmailAutomaticStatusUpdate = 27,
+	[Display(Name = "Email, Reply")]
+	EmailReply = 28,
+	[Display(Name = "Email, Customer Message")]
+	EmailCustomerMessage = 29,
+	[Display(Name = "Text, Automatic Status Update")]
+	TextAutomaticStatusUpdate = 30,
+	[Display(Name = "Text, Reply")]
+	TextReply = 31,
+	[Display(Name = "Text, Customer Message")]
+	TextCustomerMessage = 32,
+	[Display(Name = "CSI Survey, received")]
+	CSISurveyReceived = 33,
+	[Display(Name = "Hot sheet, acknowledged")]
+	HotSheetAcknowledged = 34,
+	[Display(Name = "CSI survey, sent via email")]
+	EmailCSISurveySent = 35,
+	[Display(Name = "Post delivery survey, sent via email")]
+	EmailPostDeliverySurveySent = 36,
+	[Display(Name = "Post delivery feedback, received")]
+	PostDeliveryFeedbackReceived = 37,
+	[Display(Name = "CSI survey, sent via text")]
+	TextCSISurveySent = 38,
+	[Display(Name = "Post delivery survey, sent via text")]
+	TextPostDeliverySurveySent = 39,
+	[Display(Name = "Email, repair delayed")]
+	EmailRepairDelayed = 40,
+	[Display(Name = "Email, repair complete")]
+	EmailRepairComplete = 41,
+	[Display(Name = "Email, status update")]
+	EmailStatusUpdate = 42,
+	[Display(Name = "Email, general")]
+	EmailGeneral = 43,
+	[Display(Name = "Text, repair delayed")]
+	TextRepairDelayed = 44,
+	[Display(Name = "Text, repair complete")]
+	TextRepairComplete = 45,
+	[Display(Name = "Text, status update")]
+	TextStatusUpdate = 46,
+	[Display(Name = "Text, general")]
+	TextGeneral = 47
+}

@@ -1,0 +1,50 @@
+package com.cccis.cccone.views.myPay.dashboard.dashCards.models;
+
+import java.math.RoundingMode;
+import java.text.NumberFormat;
+import java.util.Locale;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: PayCardValuesViewModel.kt */
+/* JADX INFO: loaded from: classes6.dex */
+@Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0002\b\u0012\bf\u0018\u0000 \u00142\u00020\u0001:\u0001\u0014R\u0012\u0010\u0002\u001a\u00020\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0004\u0010\u0005R\u0012\u0010\u0006\u001a\u00020\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0007\u0010\u0005R\u0014\u0010\b\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\t\u0010\u0005R\u0014\u0010\n\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u000b\u0010\u0005R\u0014\u0010\f\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\r\u0010\u0005R\u0014\u0010\u000e\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u000f\u0010\u0005R\u0014\u0010\u0010\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0011\u0010\u0005R\u0014\u0010\u0012\u001a\u0004\u0018\u00010\u0003X¦\u0004¢\u0006\u0006\u001a\u0004\b\u0013\u0010\u0005¨\u0006\u0015À\u0006\u0003"}, d2 = {"Lcom/cccis/cccone/views/myPay/dashboard/dashCards/models/IPayCardValues;", "", "mainValue", "", "getMainValue", "()Ljava/lang/String;", "mainValueDescription", "getMainValueDescription", "firstValue", "getFirstValue", "firstValueDescription", "getFirstValueDescription", "secondValue", "getSecondValue", "secondValueDescription", "getSecondValueDescription", "thirdValue", "getThirdValue", "thirdValueDescription", "getThirdValueDescription", "Companion", "androidApp"}, k = 1, mv = {2, 3, 0}, xi = 48)
+public interface IPayCardValues {
+
+    /* JADX INFO: renamed from: Companion, reason: from kotlin metadata */
+    public static final Companion INSTANCE = Companion.$$INSTANCE;
+
+    String getFirstValue();
+
+    String getFirstValueDescription();
+
+    String getMainValue();
+
+    String getMainValueDescription();
+
+    String getSecondValue();
+
+    String getSecondValueDescription();
+
+    String getThirdValue();
+
+    String getThirdValueDescription();
+
+    /* JADX INFO: compiled from: PayCardValuesViewModel.kt */
+    @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\t\b\u0002¢\u0006\u0004\b\u0002\u0010\u0003J\u0006\u0010\u0004\u001a\u00020\u0005¨\u0006\u0006"}, d2 = {"Lcom/cccis/cccone/views/myPay/dashboard/dashCards/models/IPayCardValues$Companion;", "", "<init>", "()V", "currencyFormatter", "Ljava/text/NumberFormat;", "androidApp"}, k = 1, mv = {2, 3, 0}, xi = 48)
+    public static final class Companion {
+        static final /* synthetic */ Companion $$INSTANCE = new Companion();
+
+        private Companion() {
+        }
+
+        public final NumberFormat currencyFormatter() {
+            NumberFormat currencyInstance = NumberFormat.getCurrencyInstance(Locale.US);
+            currencyInstance.setMinimumFractionDigits(2);
+            currencyInstance.setMinimumIntegerDigits(1);
+            currencyInstance.setRoundingMode(RoundingMode.HALF_UP);
+            Intrinsics.checkNotNullExpressionValue(currencyInstance, "apply(...)");
+            return currencyInstance;
+        }
+    }
+}
